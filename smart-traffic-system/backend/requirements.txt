@@ -1,0 +1,64 @@
+# FastAPI Backend Dependencies
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.25
+pyodbc==5.0.1
+pymssql==2.2.11
+alembic==1.13.1
+
+# Data Validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+email-validator==2.1.0
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+
+# HTTP Requests
+httpx==0.26.0
+requests==2.31.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.3
+scipy==1.11.4  # For KDTree spatial indexing in A*-OSM routing
+
+# Machine Learning Models (for traffic prediction)
+scikit-learn==1.6.1
+xgboost==2.0.3
+lightgbm==4.3.0
+prophet==1.1.5
+joblib==1.3.2
+
+# Redis Cache (Optional)
+redis==5.0.1
+hiredis==2.3.2
+
+# API Documentation
+pyyaml==6.0.1
+
+# Logging & Monitoring
+python-json-logger==2.0.7
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+
+# CORS
+fastapi-cors==0.0.6
+
+# Background Tasks
+celery==5.3.6
+kombu==5.3.5
+
+# Utils
+python-dateutil==2.8.2
+pytz==2024.1

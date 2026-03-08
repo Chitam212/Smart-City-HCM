@@ -1,0 +1,26 @@
+# ML Dependencies for Smart Traffic System
+# Tested with Python 3.14.2 on Windows
+# Install: pip install -r requirements-ml-demo.txt
+
+# Core ML packages
+numpy>=2.0.0
+pandas>=2.0.0
+scipy>=1.10.0
+joblib>=1.3.0
+
+# ML model packages (required to load trained models)
+scikit-learn>=1.6.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+prophet>=1.1.0
+
+# Backend dependencies
+fastapi>=0.109.0
+uvicorn>=0.27.0
+sqlalchemy>=2.0.0
+pyodbc>=5.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-multipart>=0.0.6
+structlog>=24.0.0
+python-dotenv>=1.0.0

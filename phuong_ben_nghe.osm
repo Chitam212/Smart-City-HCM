@@ -1,0 +1,4164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.8 e802775f">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-01-17T16:18:46Z"/>
+
+  <node id="411917839" lat="10.7711389" lon="106.7010820"/>
+  <node id="411917880" lat="10.7730152" lon="106.7050529"/>
+  <node id="411917881" lat="10.7727751" lon="106.7048194"/>
+  <node id="411918235" lat="10.7736252" lon="106.6973539"/>
+  <node id="411918237" lat="10.7737724" lon="106.6976249"/>
+  <node id="411918295" lat="10.7742105" lon="106.6982785">
+    <tag k="noexit" v="yes"/>
+  </node>
+  <node id="411918296" lat="10.7739895" lon="106.6979749"/>
+  <node id="411918328" lat="10.7718772" lon="106.7057885"/>
+  <node id="411918577" lat="10.7786557" lon="106.7053153"/>
+  <node id="411918626" lat="10.7772320" lon="106.7047810"/>
+  <node id="411918627" lat="10.7776340" lon="106.7043473"/>
+  <node id="411918767" lat="10.7796124" lon="106.6988256"/>
+  <node id="411918773" lat="10.7803507" lon="106.6988748">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="411918775" lat="10.7800465" lon="106.6991949"/>
+  <node id="411918796" lat="10.7748235" lon="106.7062362"/>
+  <node id="411918803" lat="10.7756531" lon="106.7060822"/>
+  <node id="411918805" lat="10.7757948" lon="106.7063124"/>
+  <node id="411918810" lat="10.7749860" lon="106.7060302"/>
+  <node id="411918812" lat="10.7753320" lon="106.7059333"/>
+  <node id="411918830" lat="10.7758180" lon="106.6970750"/>
+  <node id="411918850" lat="10.7777077" lon="106.6970183"/>
+  <node id="411918860" lat="10.7710773" lon="106.7024222"/>
+  <node id="411918867" lat="10.7710294" lon="106.7033721"/>
+  <node id="411919024" lat="10.7769226" lon="106.7058817"/>
+  <node id="411919045" lat="10.7772268" lon="106.7057341"/>
+  <node id="411919193" lat="10.7768018" lon="106.6999227">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="411919215" lat="10.7756638" lon="106.7004291"/>
+  <node id="411919306" lat="10.7777760" lon="106.6988723">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="411919358" lat="10.7731147" lon="106.7000909"/>
+  <node id="411919360" lat="10.7735902" lon="106.7000977">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="411919362" lat="10.7719661" lon="106.6989634"/>
+  <node id="411919405" lat="10.7741609" lon="106.7010766"/>
+  <node id="411919474" lat="10.7716176" lon="106.7004980"/>
+  <node id="411919545" lat="10.7752637" lon="106.7039506"/>
+  <node id="411919580" lat="10.7749051" lon="106.7043426"/>
+  <node id="411919668" lat="10.7742686" lon="106.6975082"/>
+  <node id="411921534" lat="10.7803853" lon="106.7032908"/>
+  <node id="411925850" lat="10.7753380" lon="106.6976010"/>
+  <node id="411925934" lat="10.7781081" lon="106.7047964"/>
+  <node id="411925937" lat="10.7736801" lon="106.7056516"/>
+  <node id="411925939" lat="10.7783352" lon="106.7045538"/>
+  <node id="411925940" lat="10.7788759" lon="106.7050579"/>
+  <node id="411925956" lat="10.7813583" lon="106.7053602"/>
+  <node id="411925958" lat="10.7779066" lon="106.7061554"/>
+  <node id="411925962" lat="10.7761461" lon="106.7055219"/>
+  <node id="411926001" lat="10.7737053" lon="106.6994435"/>
+  <node id="411926010" lat="10.7754270" lon="106.7048401"/>
+  <node id="411926031" lat="10.7742396" lon="106.7050605"/>
+  <node id="411926043" lat="10.7805129" lon="106.7069926"/>
+  <node id="411926153" lat="10.7732529" lon="106.7031424"/>
+  <node id="411926157" lat="10.7772405" lon="106.7018045">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="411926158" lat="10.7738380" lon="106.7036705"/>
+  <node id="411926196" lat="10.7728438" lon="106.7026060"/>
+  <node id="411926197" lat="10.7723028" lon="106.7018947"/>
+  <node id="411926201" lat="10.7791894" lon="106.7001527"/>
+  <node id="411926378" lat="10.7773934" lon="106.7041193">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="411926380" lat="10.7779522" lon="106.7010349">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="411926393" lat="10.7765349" lon="106.7050971">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="411926407" lat="10.7718630" lon="106.7039130"/>
+  <node id="411926412" lat="10.7748371" lon="106.6981499"/>
+  <node id="411926438" lat="10.7731556" lon="106.6976491"/>
+  <node id="411926455" lat="10.7732605" lon="106.7014575">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="411926498" lat="10.7792329" lon="106.7035889"/>
+  <node id="411926505" lat="10.7734407" lon="106.6981058"/>
+  <node id="411926537" lat="10.7740726" lon="106.6990186"/>
+  <node id="411926545" lat="10.7746638" lon="106.6995694">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="411926586" lat="10.7734873" lon="106.7023364"/>
+  <node id="411926594" lat="10.7791968" lon="106.7021750">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="411926596" lat="10.7797806" lon="106.7040024"/>
+  <node id="411926617" lat="10.7739958" lon="106.6971210">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="411926620" lat="10.7736167" lon="106.7028018"/>
+  <node id="411926624" lat="10.7801873" lon="106.7010602">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="411926694" lat="10.7763635" lon="106.6984594">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="411926696" lat="10.7767991" lon="106.6979831"/>
+  <node id="411926701" lat="10.7785250" lon="106.7029239"/>
+  <node id="411926702" lat="10.7776192" lon="106.7038862">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="412073670" lat="10.7765936" lon="106.7036161"/>
+  <node id="412073671" lat="10.7768237" lon="106.7036181"/>
+  <node id="412073673" lat="10.7770573" lon="106.7030337"/>
+  <node id="1769277420" lat="10.7735128" lon="106.7001792">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="1769277421" lat="10.7760291" lon="106.7031197"/>
+  <node id="1769277433" lat="10.7763893" lon="106.7027286">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="1769277447" lat="10.7731909" lon="106.7000059"/>
+  <node id="1769277472" lat="10.7765708" lon="106.7012198"/>
+  <node id="1769277475" lat="10.7761671" lon="106.7029698">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="1770305098" lat="10.7761032" lon="106.7047032"/>
+  <node id="1771302992" lat="10.7794690" lon="106.6998199">
+    <tag k="crossing" v="zebra"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="1985346078" lat="10.7765403" lon="106.7025647"/>
+  <node id="2032267525" lat="10.7729233" lon="106.7002992"/>
+  <node id="2034589230" lat="10.7741513" lon="106.7033318"/>
+  <node id="2034589236" lat="10.7742510" lon="106.7037193"/>
+  <node id="2036082855" lat="10.7747161" lon="106.7061820"/>
+  <node id="2036083003" lat="10.7753491" lon="106.7057335">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2036083066" lat="10.7747778" lon="106.7064454"/>
+  <node id="2036083168" lat="10.7718595" lon="106.7063094"/>
+  <node id="2036083298" lat="10.7729853" lon="106.7064008"/>
+  <node id="2036083465" lat="10.7757982" lon="106.7059198">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2036083527" lat="10.7759006" lon="106.7062744"/>
+  <node id="2036083533" lat="10.7714318" lon="106.7062713"/>
+  <node id="2036083580" lat="10.7748598" lon="106.7058636">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2036083610" lat="10.7746334" lon="106.7065281"/>
+  <node id="2043347015" lat="10.7762943" lon="106.7009788"/>
+  <node id="2043347017" lat="10.7787367" lon="106.7017527"/>
+  <node id="2043347100" lat="10.7771014" lon="106.6996028"/>
+  <node id="2043347112" lat="10.7772614" lon="106.6994319"/>
+  <node id="2303320812" lat="10.7762559" lon="106.6985782">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2379946604" lat="10.7717626" lon="106.7049615"/>
+  <node id="2379946616" lat="10.7713618" lon="106.7045958"/>
+  <node id="2392496461" lat="10.7750212" lon="106.7002080"/>
+  <node id="2392496463" lat="10.7753828" lon="106.7005478"/>
+  <node id="2408528251" lat="10.7799273" lon="106.6984861"/>
+  <node id="2408529960" lat="10.7787668" lon="106.6997738"/>
+  <node id="2730493477" lat="10.7711821" lon="106.7043435"/>
+  <node id="2899065688" lat="10.7733579" lon="106.6981566">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2899065691" lat="10.7727875" lon="106.6985066">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2907818487" lat="10.7771800" lon="106.7034401"/>
+  <node id="2907818488" lat="10.7769646" lon="106.7037077"/>
+  <node id="2907818491" lat="10.7767357" lon="106.7027396">
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="2907818497" lat="10.7765670" lon="106.7025356">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2907818498" lat="10.7762153" lon="106.7029175"/>
+  <node id="2907818499" lat="10.7764459" lon="106.7026671"/>
+  <node id="2907860298" lat="10.7790548" lon="106.6994483">
+    <tag k="crossing" v="zebra"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2907864527" lat="10.7760402" lon="106.7012568">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="3257659068" lat="10.7783209" lon="106.7039006"/>
+  <node id="3257659069" lat="10.7779400" lon="106.7035687"/>
+  <node id="3335337343" lat="10.7749426" lon="106.7029702"/>
+  <node id="3335337345" lat="10.7755944" lon="106.7035916"/>
+  <node id="3342034658" lat="10.7769933" lon="106.7055167"/>
+  <node id="3451232672" lat="10.7811837" lon="106.7052099"/>
+  <node id="3486801774" lat="10.7764913" lon="106.7000666"/>
+  <node id="3490015097" lat="10.7737951" lon="106.7037168">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="supervised" v="no"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="3490015101" lat="10.7751582" lon="106.7020145">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="supervised" v="no"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="3490015104" lat="10.7754193" lon="106.7024535">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="supervised" v="no"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="4488979654" lat="10.7755049" lon="106.7059790"/>
+  <node id="4488979655" lat="10.7751716" lon="106.7059450"/>
+  <node id="4488979656" lat="10.7748658" lon="106.7061619"/>
+  <node id="4488979657" lat="10.7752543" lon="106.7059310"/>
+  <node id="4488979658" lat="10.7749244" lon="106.7060884"/>
+  <node id="4605168357" lat="10.7804132" lon="106.7045468"/>
+  <node id="4605168359" lat="10.7802681" lon="106.7048380"/>
+  <node id="4605172844" lat="10.7799124" lon="106.7057190"/>
+  <node id="4605172845" lat="10.7797095" lon="106.7057900"/>
+  <node id="4605172846" lat="10.7796430" lon="106.7058630">
+    <tag k="noexit" v="yes"/>
+  </node>
+  <node id="4605172855" lat="10.7795399" lon="106.7056219">
+    <tag k="noexit" v="yes"/>
+  </node>
+  <node id="4605174337" lat="10.7803208" lon="106.7058477"/>
+  <node id="4605174338" lat="10.7799545" lon="106.7056734"/>
+  <node id="4605174339" lat="10.7803735" lon="106.7049143"/>
+  <node id="4605175933" lat="10.7800151" lon="106.7046381"/>
+  <node id="4605175934" lat="10.7797497" lon="106.7043893"/>
+  <node id="4605175935" lat="10.7795863" lon="106.7042275"/>
+  <node id="4605177117" lat="10.7793643" lon="106.7054186"/>
+  <node id="4605178539" lat="10.7796713" lon="106.7054309"/>
+  <node id="4605180970" lat="10.7792703" lon="106.7045988"/>
+  <node id="4605180971" lat="10.7797085" lon="106.7050050"/>
+  <node id="4605181153" lat="10.7790824" lon="106.7051718"/>
+  <node id="4605181279" lat="10.7794851" lon="106.7052738"/>
+  <node id="4605181280" lat="10.7792030" lon="106.7050299"/>
+  <node id="4605319047" lat="10.7797805" lon="106.7055180"/>
+  <node id="4605319667" lat="10.7799868" lon="106.7052651"/>
+  <node id="4605319668" lat="10.7798851" lon="106.7051481"/>
+  <node id="4605453644" lat="10.7786471" lon="106.6979087"/>
+  <node id="4634456202" lat="10.7732524" lon="106.6999346"/>
+  <node id="4649997168" lat="10.7734139" lon="106.7000855"/>
+  <node id="5247691966" lat="10.7719307" lon="106.7062328">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="5247691967" lat="10.7718214" lon="106.7058503"/>
+  <node id="5247691973" lat="10.7720690" lon="106.7060825"/>
+  <node id="5307201010" lat="10.7770464" lon="106.7036061"/>
+  <node id="5467207442" lat="10.7792769" lon="106.6991961"/>
+  <node id="5467207443" lat="10.7796594" lon="106.6996056"/>
+  <node id="5735511414" lat="10.7733581" lon="106.7053711"/>
+  <node id="5735791227" lat="10.7745989" lon="106.7046770"/>
+  <node id="5737753346" lat="10.7723008" lon="106.7036719"/>
+  <node id="5737753349" lat="10.7715779" lon="106.7047947"/>
+  <node id="5737753350" lat="10.7722276" lon="106.7053990"/>
+  <node id="5742669198" lat="10.7794408" lon="106.7047553"/>
+  <node id="5742670248" lat="10.7776213" lon="106.7021246"/>
+  <node id="5742670251" lat="10.7780582" lon="106.7025225"/>
+  <node id="5743072751" lat="10.7758208" lon="106.6990461">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="5743072752" lat="10.7761813" lon="106.7011025"/>
+  <node id="5743072754" lat="10.7758977" lon="106.7006330"/>
+  <node id="5743072756" lat="10.7791209" lon="106.7034943"/>
+  <node id="5743072763" lat="10.7808320" lon="106.7049061"/>
+  <node id="5763135323" lat="10.7761750" lon="106.7002132"/>
+  <node id="5763135331" lat="10.7757117" lon="106.7004089"/>
+  <node id="5763135348" lat="10.7743711" lon="106.6986868"/>
+  <node id="5763135354" lat="10.7743715" lon="106.6976222"/>
+  <node id="5763135357" lat="10.7751650" lon="106.6978099"/>
+  <node id="5763135365" lat="10.7738035" lon="106.6986482"/>
+  <node id="5778421275" lat="10.7793325" lon="106.6991337"/>
+  <node id="6111679647" lat="10.7746911" lon="106.7041388"/>
+  <node id="6315539754" lat="10.7789608" lon="106.6982060"/>
+  <node id="6315539755" lat="10.7788406" lon="106.6980921"/>
+  <node id="6315539756" lat="10.7785463" lon="106.6980194"/>
+  <node id="6534599271" lat="10.7740427" lon="106.7039448"/>
+  <node id="6534620906" lat="10.7737699" lon="106.7036114">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="6534620912" lat="10.7744418" lon="106.7035125">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="6534620913" lat="10.7741971" lon="106.7032823">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="6534620921" lat="10.7749592" lon="106.7029521">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="6534620924" lat="10.7747048" lon="106.7027218">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="6534620932" lat="10.7754591" lon="106.7024107">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="6534620936" lat="10.7755952" lon="106.7017437">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="6534620987" lat="10.7755657" lon="106.7017759">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6534620990" lat="10.7758363" lon="106.7020232">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6534620993" lat="10.7762390" lon="106.7015828">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6534620996" lat="10.7764025" lon="106.7014039">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6534620997" lat="10.7761307" lon="106.7011579">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6747041331" lat="10.7715314" lon="106.7061637">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="6747121884" lat="10.7755858" lon="106.7060247"/>
+  <node id="6747143920" lat="10.7731087" lon="106.7062644">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="lowered"/>
+  </node>
+  <node id="6747154747" lat="10.7712830" lon="106.7042190"/>
+  <node id="6747172985" lat="10.7754180" lon="106.7059486"/>
+  <node id="6747172986" lat="10.7753411" lon="106.7058247"/>
+  <node id="6747172987" lat="10.7754684" lon="106.7058482"/>
+  <node id="6747172988" lat="10.7755782" lon="106.7058993"/>
+  <node id="6747172989" lat="10.7757236" lon="106.7060029"/>
+  <node id="6747199442" lat="10.7746425" lon="106.7064714"/>
+  <node id="6747199443" lat="10.7746583" lon="106.7063782"/>
+  <node id="6747199445" lat="10.7747629" lon="106.7061052"/>
+  <node id="6747199446" lat="10.7748279" lon="106.7060209"/>
+  <node id="6747199447" lat="10.7749157" lon="106.7059388"/>
+  <node id="6747216640" lat="10.7711167" lon="106.7033383">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6747261114" lat="10.7711795" lon="106.7023801">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6747284156" lat="10.7712462" lon="106.7010340">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:sound" v="no"/>
+  </node>
+  <node id="6751232470" lat="10.7718495" lon="106.7008595">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6751232471" lat="10.7733701" lon="106.7003295"/>
+  <node id="6751232472" lat="10.7730502" lon="106.7000310">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6753854476" lat="10.7768678" lon="106.6980468">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6753854478" lat="10.7747604" lon="106.6996637">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="6753854479" lat="10.7747818" lon="106.6995213">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="6789205999" lat="10.7757371" lon="106.7003981">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6789206000" lat="10.7755606" lon="106.7003388">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6789206001" lat="10.7757836" lon="106.7005335">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="6789206002" lat="10.7755241" lon="106.7004881">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="6789206004" lat="10.7748982" lon="106.7006877"/>
+  <node id="6789206006" lat="10.7747175" lon="106.7004749"/>
+  <node id="6789206007" lat="10.7749136" lon="106.7007549"/>
+  <node id="6789206009" lat="10.7743278" lon="106.7012320"/>
+  <node id="6789206010" lat="10.7740715" lon="106.7009923">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="6789206011" lat="10.7740484" lon="106.7011250">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="6789206017" lat="10.7737980" lon="106.7012299"/>
+  <node id="6789206019" lat="10.7722359" lon="106.7017943">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6789293583" lat="10.7739356" lon="106.6991737">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6789293584" lat="10.7741780" lon="106.6991180">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6789338780" lat="10.7732123" lon="106.6977376">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6789338781" lat="10.7733896" lon="106.6980248">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6789338782" lat="10.7735132" lon="106.6982166">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6789356585" lat="10.7736891" lon="106.6984781"/>
+  <node id="6793473872" lat="10.7728441" lon="106.7016378"/>
+  <node id="6793473874" lat="10.7732961" lon="106.7015845">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6793473877" lat="10.7724035" lon="106.7018429">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6793473878" lat="10.7723752" lon="106.7019908">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6793552945" lat="10.7740088" lon="106.6989539">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6793552946" lat="10.7741412" lon="106.6989405">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6793552947" lat="10.7745517" lon="106.6994682">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6858588489" lat="10.7791384" lon="106.6973782"/>
+  <node id="6858588490" lat="10.7799943" lon="106.6981862">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="6859935900" lat="10.7789593" lon="106.6999459"/>
+  <node id="6938141814" lat="10.7747879" lon="106.7063660"/>
+  <node id="6938157974" lat="10.7782094" lon="106.7032752"/>
+  <node id="6938221608" lat="10.7797595" lon="106.7057905"/>
+  <node id="6938221609" lat="10.7798695" lon="106.7057520"/>
+  <node id="7498869235" lat="10.7770535" lon="106.7031120"/>
+  <node id="7498869236" lat="10.7770245" lon="106.7032045"/>
+  <node id="7498869237" lat="10.7767268" lon="106.7035907"/>
+  <node id="7498869242" lat="10.7770265" lon="106.7032981"/>
+  <node id="7498869314" lat="10.7758719" lon="106.7022434"/>
+  <node id="7498869315" lat="10.7766286" lon="106.7012702">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="7498869318" lat="10.7764950" lon="106.7013027"/>
+  <node id="7498869413" lat="10.7741214" lon="106.7005848"/>
+  <node id="7500135648" lat="10.7771960" lon="106.7018527">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="7500135649" lat="10.7772938" lon="106.7018441">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="7500135650" lat="10.7773047" lon="106.7017351">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="7500135653" lat="10.7787207" lon="106.7017380"/>
+  <node id="7500135660" lat="10.7782399" lon="106.7012979"/>
+  <node id="7500135731" lat="10.7775867" lon="106.7014301"/>
+  <node id="7500135735" lat="10.7774679" lon="106.7015585"/>
+  <node id="7500135737" lat="10.7767183" lon="106.7013484"/>
+  <node id="7500135744" lat="10.7752183" lon="106.7021702">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="7501020283" lat="10.7784306" lon="106.6986656"/>
+  <node id="7501020284" lat="10.7781521" lon="106.6984587"/>
+  <node id="7501050885" lat="10.7783574" lon="106.6986360"/>
+  <node id="7501050904" lat="10.7782759" lon="106.6993259"/>
+  <node id="7501050919" lat="10.7787267" lon="106.7001974"/>
+  <node id="7501050922" lat="10.7788644" lon="106.7000485"/>
+  <node id="7501050929" lat="10.7789310" lon="106.7005953"/>
+  <node id="7501050931" lat="10.7792809" lon="106.7002377"/>
+  <node id="7501050996" lat="10.7774104" lon="106.6992727"/>
+  <node id="7501051052" lat="10.7773654" lon="106.7004489"/>
+  <node id="7501051053" lat="10.7771599" lon="106.7002614"/>
+  <node id="7501051191" lat="10.7789839" lon="106.6982279"/>
+  <node id="7502310177" lat="10.7774332" lon="106.6992485"/>
+  <node id="7502330343" lat="10.7770336" lon="106.6996752"/>
+  <node id="7502330350" lat="10.7770749" lon="106.6996311"/>
+  <node id="7502330531" lat="10.7773306" lon="106.6984647"/>
+  <node id="7502330534" lat="10.7774818" lon="106.6986039"/>
+  <node id="7502330560" lat="10.7782379" lon="106.6983598"/>
+  <node id="7502330652" lat="10.7785357" lon="106.6978031">
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="7502727863" lat="10.7750468" lon="106.6983434"/>
+  <node id="7502727869" lat="10.7753433" lon="106.6986091"/>
+  <node id="7502727952" lat="10.7752590" lon="106.7000609"/>
+  <node id="7502728047" lat="10.7763625" lon="106.6995298"/>
+  <node id="7503000199" lat="10.7724025" lon="106.7005338"/>
+  <node id="7503285429" lat="10.7718074" lon="106.7003573"/>
+  <node id="7503285430" lat="10.7720175" lon="106.7002172"/>
+  <node id="7503285439" lat="10.7726254" lon="106.6996276"/>
+  <node id="7503285531" lat="10.7722012" lon="106.7006181"/>
+  <node id="7512742675" lat="10.7733821" lon="106.7019531"/>
+  <node id="7512761487" lat="10.7740779" lon="106.7032608">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="7512761518" lat="10.7733666" lon="106.7030664"/>
+  <node id="7513216533" lat="10.7797367" lon="106.6995207"/>
+  <node id="7514003738" lat="10.7802601" lon="106.6984437"/>
+  <node id="7520559990" lat="10.7721124" lon="106.7019780">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="7520799021" lat="10.7712342" lon="106.7042707"/>
+  <node id="7520799060" lat="10.7730312" lon="106.7045425"/>
+  <node id="7529106252" lat="10.7788726" lon="106.7025362"/>
+  <node id="7529106253" lat="10.7791061" lon="106.7027418"/>
+  <node id="7529106274" lat="10.7796786" lon="106.7026273"/>
+  <node id="7529106293" lat="10.7800206" lon="106.7037396"/>
+  <node id="7529106315" lat="10.7800268" lon="106.7042143"/>
+  <node id="7529106402" lat="10.7810737" lon="106.7051153"/>
+  <node id="7902006416" lat="10.7752347" lon="106.7058226"/>
+  <node id="7902006417" lat="10.7749924" lon="106.7058924"/>
+  <node id="7902006418" lat="10.7751494" lon="106.7058378"/>
+  <node id="7902006421" lat="10.7756565" lon="106.7059512"/>
+  <node id="7915748072" lat="10.7715086" lon="106.7041000"/>
+  <node id="7940914502" lat="10.7738279" lon="106.6980638"/>
+  <node id="9403108730" lat="10.7751104" lon="106.7006681"/>
+  <node id="9403108731" lat="10.7752934" lon="106.7011150"/>
+  <node id="9403108732" lat="10.7751332" lon="106.7007237"/>
+  <node id="9403108733" lat="10.7771894" lon="106.6995088"/>
+  <node id="9608426541" lat="10.7743715" lon="106.7009856"/>
+  <node id="9633019642" lat="10.7759573" lon="106.7062535">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="9708695734" lat="10.7744849" lon="106.7009380"/>
+  <node id="9709840998" lat="10.7747245" lon="106.7061681"/>
+  <node id="9713062518" lat="10.7742764" lon="106.7010257"/>
+  <node id="9713062519" lat="10.7741638" lon="106.7009217">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="9722186805" lat="10.7733303" lon="106.6998498"/>
+  <node id="9765777685" lat="10.7744201" lon="106.7011613">
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="9765777686" lat="10.7744954" lon="106.7011041">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="9765777687" lat="10.7745838" lon="106.7010323">
+    <tag k="button_operated" v="no"/>
+    <tag k="check_date:traffic_signals:sound" v="2023-02-14"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="9765777688" lat="10.7743349" lon="106.7007934"/>
+  <node id="9765777689" lat="10.7742400" lon="106.7008652"/>
+  <node id="9824009360" lat="10.7735274" lon="106.7000374"/>
+  <node id="9824009361" lat="10.7723589" lon="106.6989273"/>
+  <node id="9824009362" lat="10.7722762" lon="106.6990117">
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="9859389475" lat="10.7808561" lon="106.7049280"/>
+  <node id="9941802076" lat="10.7768717" lon="106.7054054"/>
+  <node id="9941802077" lat="10.7772033" lon="106.7050434"/>
+  <node id="9998001439" lat="10.7721455" lon="106.6990433"/>
+  <node id="10107064849" lat="10.7722105" lon="106.6990810">
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10107064850" lat="10.7721344" lon="106.6991620"/>
+  <node id="10107064851" lat="10.7732660" lon="106.6997886"/>
+  <node id="10107064852" lat="10.7731899" lon="106.6998752">
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10107064853" lat="10.7731269" lon="106.6999462">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+  </node>
+  <node id="10107064855" lat="10.7734489" lon="106.7002465">
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10107064856" lat="10.7733219" lon="106.7001272"/>
+  <node id="10107064857" lat="10.7732070" lon="106.7001788"/>
+  <node id="10197901323" lat="10.7759740" lon="106.7013293">
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10215970014" lat="10.7741968" lon="106.6997560"/>
+  <node id="10236343236" lat="10.7759609" lon="106.7023269">
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10236343238" lat="10.7757431" lon="106.7025673">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10236343248" lat="10.7756229" lon="106.7024532">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10236343252" lat="10.7763095" lon="106.7026537">
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10236343257" lat="10.7761655" lon="106.7025188">
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10236343258" lat="10.7724901" lon="106.7004972"/>
+  <node id="10236362520" lat="10.7759452" lon="106.7027592">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10236362537" lat="10.7760877" lon="106.7028944">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10264812158" lat="10.7753759" lon="106.7017772"/>
+  <node id="10264812159" lat="10.7752990" lon="106.7018610"/>
+  <node id="10264812160" lat="10.7752330" lon="106.7019330">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="supervised" v="no"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="10315805789" lat="10.7714456" lon="106.6984194"/>
+  <node id="10315805790" lat="10.7718471" lon="106.6987316"/>
+  <node id="10315805798" lat="10.7715858" lon="106.6985321">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:countdown" v="yes"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="10315839947" lat="10.7717669" lon="106.6986802"/>
+  <node id="10558393145" lat="10.7721665" lon="106.6989052"/>
+  <node id="10558393146" lat="10.7719337" lon="106.6987730"/>
+  <node id="10560232671" lat="10.7758404" lon="106.7022138">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="supervised" v="no"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="10560232672" lat="10.7756103" lon="106.7019975"/>
+  <node id="10560232673" lat="10.7752631" lon="106.7021150"/>
+  <node id="10560232674" lat="10.7755164" lon="106.7023520"/>
+  <node id="10560232675" lat="10.7754753" lon="106.7018715"/>
+  <node id="10560232676" lat="10.7757406" lon="106.7021203"/>
+  <node id="10700118730" lat="10.7751028" lon="106.7059651"/>
+  <node id="10700118731" lat="10.7750455" lon="106.7059902"/>
+  <node id="10700203388" lat="10.7736159" lon="106.7057234">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="lowered"/>
+  </node>
+  <node id="10700203389" lat="10.7737453" lon="106.7056883">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="lowered"/>
+  </node>
+  <node id="10700203390" lat="10.7736214" lon="106.7056098">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="lowered"/>
+  </node>
+  <node id="10700203391" lat="10.7737492" lon="106.7055781">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="lowered"/>
+  </node>
+  <node id="10700203392" lat="10.7730822" lon="106.7051152">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10700203393" lat="10.7730816" lon="106.7049813">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10704018457" lat="10.7712777" lon="106.7045120"/>
+  <node id="10708583784" lat="10.7794619" lon="106.7060711"/>
+  <node id="10709212302" lat="10.7763532" lon="106.7061028"/>
+  <node id="10709220663" lat="10.7759815" lon="106.7057121"/>
+  <node id="10709220677" lat="10.7756448" lon="106.7059435"/>
+  <node id="10709220682" lat="10.7754281" lon="106.7058383"/>
+  <node id="10710502793" lat="10.7771333" lon="106.7058004"/>
+  <node id="10713483981" lat="10.7801835" lon="106.7047728"/>
+  <node id="10713542940" lat="10.7800684" lon="106.7051442"/>
+  <node id="10716973337" lat="10.7806634" lon="106.7047614"/>
+  <node id="10736469789" lat="10.7746529" lon="106.7061514">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10754326000" lat="10.7748000" lon="106.7063051"/>
+  <node id="10754326001" lat="10.7746807" lon="106.7062810"/>
+  <node id="10754326002" lat="10.7750720" lon="106.7058612"/>
+  <node id="10828987444" lat="10.7775580" lon="106.7038241"/>
+  <node id="10828987445" lat="10.7773356" lon="106.7040638"/>
+  <node id="10828987446" lat="10.7777710" lon="106.7037422"/>
+  <node id="10828987447" lat="10.7775138" lon="106.7037792"/>
+  <node id="10942561831" lat="10.7716860" lon="106.6978751"/>
+  <node id="10996605791" lat="10.7735970" lon="106.6983412"/>
+  <node id="11135427924" lat="10.7768808" lon="106.7014930"/>
+  <node id="11140335678" lat="10.7746071" lon="106.7055238"/>
+  <node id="11140371367" lat="10.7742525" lon="106.7050468"/>
+  <node id="11221021745" lat="10.7722615" lon="106.6988354"/>
+  <node id="11221021746" lat="10.7720934" lon="106.6988525"/>
+  <node id="11221021747" lat="10.7720163" lon="106.6988105"/>
+  <node id="11281872815" lat="10.7712228" lon="106.7044341"/>
+  <node id="11305065255" lat="10.7745255" lon="106.6996234">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11305274928" lat="10.7748542" lon="106.6994888"/>
+  <node id="11313988728" lat="10.7763109" lon="106.6985175"/>
+  <node id="11313988755" lat="10.7753090" lon="106.6985788"/>
+  <node id="11313988766" lat="10.7759040" lon="106.6989594">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11313988767" lat="10.7757513" lon="106.6990941">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11313988768" lat="10.7758902" lon="106.6991081">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11314016769" lat="10.7757213" lon="106.6989550">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11402829456" lat="10.7730376" lon="106.6998619"/>
+  <node id="11434400040" lat="10.7796485" lon="106.7042891"/>
+  <node id="11494677862" lat="10.7757171" lon="106.6991093">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+  </node>
+  <node id="11534254619" lat="10.7746195" lon="106.7008805">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11534254621" lat="10.7751270" lon="106.7007087"/>
+  <node id="11534254624" lat="10.7762580" lon="106.7010186"/>
+  <node id="11537242378" lat="10.7768497" lon="106.6999680">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11537242383" lat="10.7778836" lon="106.7009668">
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11537242387" lat="10.7780324" lon="106.7009481">
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11537242391" lat="10.7786719" lon="106.6996852">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11540373964" lat="10.7768402" lon="106.6998817">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11551555124" lat="10.7784541" lon="106.7028629">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11551555125" lat="10.7785732" lon="106.7028701">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11578039941" lat="10.7774694" lon="106.7037341"/>
+  <node id="11578039944" lat="10.7772426" lon="106.7035037"/>
+  <node id="11640013456" lat="10.7753672" lon="106.7055256"/>
+  <node id="11753277696" lat="10.7780150" lon="106.7034918"/>
+  <node id="11753277697" lat="10.7796568" lon="106.7016787"/>
+  <node id="11782344581" lat="10.7733117" lon="106.7014358"/>
+  <node id="11782344584" lat="10.7736148" lon="106.7013075"/>
+  <node id="11782602584" lat="10.7726501" lon="106.7004241"/>
+  <node id="11873554919" lat="10.7756762" lon="106.7025038"/>
+  <node id="11893045332" lat="10.7786714" lon="106.6988461"/>
+  <node id="11893045333" lat="10.7784750" lon="106.6986918"/>
+  <node id="11893045334" lat="10.7782015" lon="106.6985014">
+    <tag k="access" v="permissive"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="11897178642" lat="10.7771628" lon="106.7017367">
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12111726048" lat="10.7799174" lon="106.7064705"/>
+  <node id="12117939940" lat="10.7767254" lon="106.6980637"/>
+  <node id="12123468100" lat="10.7798610" lon="106.7064211"/>
+  <node id="12123537705" lat="10.7796612" lon="106.7062458"/>
+  <node id="12181641731" lat="10.7800473" lon="106.6982362">
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12212093091" lat="10.7718137" lon="106.7007901"/>
+  <node id="12243543183" lat="10.7745738" lon="106.7011780"/>
+  <node id="12392839596" lat="10.7735411" lon="106.6982558"/>
+  <node id="12485856845" lat="10.7768839" lon="106.7046996"/>
+  <node id="12485856846" lat="10.7770257" lon="106.7048444"/>
+  <node id="12485856847" lat="10.7771186" lon="106.7049565"/>
+  <node id="12485856848" lat="10.7771644" lon="106.7050102">
+    <tag k="noexit" v="yes"/>
+  </node>
+  <node id="12487537451" lat="10.7745123" lon="106.7053963"/>
+  <node id="12487537452" lat="10.7747098" lon="106.7051629"/>
+  <node id="12487537453" lat="10.7747444" lon="106.7052089"/>
+  <node id="12487537454" lat="10.7747747" lon="106.7051840"/>
+  <node id="12506482377" lat="10.7748799" lon="106.7003589"/>
+  <node id="12518027091" lat="10.7792959" lon="106.7046223">
+    <tag k="access" v="permissive"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="12528588180" lat="10.7710618" lon="106.7026699"/>
+  <node id="12528588181" lat="10.7713113" lon="106.7026535"/>
+  <node id="12528588182" lat="10.7720750" lon="106.7023291"/>
+  <node id="12600101411" lat="10.7798157" lon="106.7057795"/>
+  <node id="12721904608" lat="10.7794516" lon="106.6998396"/>
+  <node id="12785300020" lat="10.7757361" lon="106.7025607"/>
+  <node id="12785300021" lat="10.7750341" lon="106.7023681"/>
+  <node id="12785300022" lat="10.7748113" lon="106.7016876"/>
+  <node id="12785300023" lat="10.7764584" lon="106.7011218"/>
+  <node id="12785555652" lat="10.7715492" lon="106.6985021">
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12785555657" lat="10.7714698" lon="106.6984371"/>
+  <node id="12794140892" lat="10.7745983" lon="106.7055120"/>
+  <node id="12884031130" lat="10.7799834" lon="106.6984256"/>
+  <node id="12884031131" lat="10.7801912" lon="106.6984129"/>
+  <node id="12884031132" lat="10.7801193" lon="106.6984017"/>
+  <node id="12884031133" lat="10.7800840" lon="106.6984031"/>
+  <node id="12884031134" lat="10.7800492" lon="106.6984089"/>
+  <node id="12920957278" lat="10.7800142" lon="106.6982050"/>
+  <node id="12920957280" lat="10.7801556" lon="106.6984050"/>
+  <node id="12920957281" lat="10.7800357" lon="106.6982976"/>
+  <node id="12920957283" lat="10.7802266" lon="106.6984260"/>
+  <node id="12920957286" lat="10.7800057" lon="106.6983970"/>
+  <node id="12920957287" lat="10.7800223" lon="106.6983646"/>
+  <node id="12920957288" lat="10.7800324" lon="106.6983295"/>
+  <node id="12920957290" lat="10.7799033" lon="106.6985119"/>
+  <node id="12946458014" lat="10.7713166" lon="106.7032535"/>
+  <node id="13102762250" lat="10.7715751" lon="106.7031439"/>
+  <node id="13235930767" lat="10.7723199" lon="106.7005684"/>
+  <way id="35112903">
+    <nd ref="411926498"/>
+    <nd ref="411925939"/>
+    <nd ref="411925934"/>
+    <nd ref="411919045"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Thi Sách"/>
+    <tag k="name:id" v="Jalan Thi Sach"/>
+    <tag k="name:ja" v="ティーサック通り"/>
+    <tag k="name:zh" v="诗索路"/>
+    <tag k="name:zh-Hant" v="詩索路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35112941">
+    <nd ref="1769277421"/>
+    <nd ref="412073670"/>
+    <nd ref="7498869237"/>
+    <nd ref="412073671"/>
+    <nd ref="2907818488"/>
+    <nd ref="10828987445"/>
+    <nd ref="411926378"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Công trường Lam Sơn"/>
+    <tag k="name:en" v="Lam Son Square"/>
+    <tag k="name:fr" v="Place Lam Son"/>
+    <tag k="name:id" v="Alun-alun Lam Son"/>
+    <tag k="name:ja" v="ラムソン広場"/>
+    <tag k="name:ms" v="Dataran Lam Son"/>
+    <tag k="name:ru" v="Площадь Лам Сон"/>
+    <tag k="name:zh" v="蓝山广场"/>
+    <tag k="name:zh-Hant" v="藍山廣場"/>
+    <tag k="old_name" v="Place Augustin Foray"/>
+    <tag k="old_name:fr" v="Place Augustin Foray"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35113028">
+    <nd ref="411926001"/>
+    <nd ref="2899065691"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Lưu Văn Lang"/>
+    <tag k="name:en" v="Luu Van Lang Street"/>
+    <tag k="name:id" v="Jalan Luu Van Lang"/>
+    <tag k="name:ms" v="Jalan Luu Van Lang"/>
+    <tag k="name:ru" v="улица Лыу Ван Ланг"/>
+    <tag k="name:vi" v="Lưu Văn Lang"/>
+    <tag k="name:zh" v="刘文郎街"/>
+  </way>
+  <way id="35113279">
+    <nd ref="411925940"/>
+    <nd ref="411925939"/>
+    <nd ref="411926702"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Đường Cao Bá Quát"/>
+    <tag k="name:en" v="Cao Bá Quát Street"/>
+    <tag k="name:id" v="Jalan Cao Ba Quat"/>
+    <tag k="name:vi" v="Cao Bá Quát"/>
+    <tag k="name:zh" v="高伯适路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35113365">
+    <nd ref="411926393"/>
+    <nd ref="9941802076"/>
+    <nd ref="3342034658"/>
+    <nd ref="411919045"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Đông Du"/>
+    <tag k="name:ja" v="ドンユー通り"/>
+    <tag k="name:vi" v="Đông Du"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35113581">
+    <nd ref="411926407"/>
+    <nd ref="411917881"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Ngô Ðức Kế"/>
+    <tag k="name:en" v="Ngo Duc Ke Street"/>
+    <tag k="name:id" v="Jalan Ngo Duc Ke"/>
+    <tag k="name:ms" v="Jalan Ngo Duc Ke"/>
+    <tag k="name:ru" v="улица Нго Дык Ке"/>
+    <tag k="name:zh" v="吴德计街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35113644">
+    <nd ref="411918627"/>
+    <nd ref="411918626"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="residential"/>
+    <tag k="motorcycle" v="yes"/>
+    <tag k="name" v="Hẻm 5 Nguyễn Siêu"/>
+  </way>
+  <way id="35113661">
+    <nd ref="411926378"/>
+    <nd ref="411918627"/>
+    <nd ref="411925934"/>
+    <nd ref="411918577"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Nguyễn Siêu"/>
+    <tag k="name:en" v="Nguyễn Siêu Street"/>
+    <tag k="name:id" v="Jalan Nguyen Sieu"/>
+    <tag k="name:vi" v="Nguyễn Siêu"/>
+    <tag k="name:zh" v="阮超路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35113663">
+    <nd ref="411918767"/>
+    <nd ref="7501051191"/>
+    <nd ref="6315539754"/>
+    <nd ref="6315539755"/>
+    <nd ref="4605453644"/>
+    <nd ref="7502330652"/>
+    <nd ref="411918850"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Hàn Thuyên"/>
+    <tag k="name:en" v="Han Thuyen Street"/>
+    <tag k="name:fr" v="Rue Han Thuyen"/>
+    <tag k="name:id" v="Jalan Han Thuyen"/>
+    <tag k="name:ms" v="Jalan Han Thuyen"/>
+    <tag k="name:ru" v="улица Хан Тхуен"/>
+    <tag k="name:zh" v="韩诠路"/>
+    <tag k="old_name:1871-1897" v="Rue de Hong Kong"/>
+    <tag k="old_name:1897-1955" v="Rue Amiral Page"/>
+  </way>
+  <way id="35113743">
+    <nd ref="9708695734"/>
+    <nd ref="11534254619"/>
+    <nd ref="6789206007"/>
+    <nd ref="9403108730"/>
+    <nd ref="2392496463"/>
+    <nd ref="6789206002"/>
+    <nd ref="411919215"/>
+    <nd ref="5763135331"/>
+    <nd ref="6789205999"/>
+    <nd ref="5763135323"/>
+    <nd ref="3486801774"/>
+    <nd ref="411919193"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Pasteur"/>
+    <tag k="name:en" v="Pasteur Street"/>
+    <tag k="name:fr" v="Rue Pasteur"/>
+    <tag k="name:id" v="Jalan Pasteur"/>
+    <tag k="name:ms" v="Jalan Pasteur"/>
+    <tag k="name:ru" v="улица Пастера"/>
+    <tag k="name:zh" v="巴斯德路"/>
+    <tag k="old_name" v="Rue Pellerin"/>
+    <tag k="old_name:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:1955-1975" v="Pasteur"/>
+    <tag k="old_name:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:en" v="Pellerin Street"/>
+    <tag k="old_name:en:1865-1955" v="Pellerin Street"/>
+    <tag k="old_name:en:1955-1975" v="Pasteur Street"/>
+    <tag k="old_name:en:1975-1991" v="Nguyen Thi Minh Khai Street"/>
+    <tag k="old_name:fr" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1955-1975" v="Rue Pasteur"/>
+    <tag k="old_name:fr:1975-1991" v="Rue Nguyen Thi Minh Khai"/>
+    <tag k="old_name:id" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1865-1955" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1955-1975" v="Jalan Pasteur"/>
+    <tag k="old_name:id:1975-1991" v="Jalan Nguyen Thi Minh Khai"/>
+    <tag k="old_name:ru" v="улица Пельрена"/>
+    <tag k="old_name:ru:1865-1955" v="улица Пельрена"/>
+    <tag k="old_name:ru:1955-1975" v="улица Пастера"/>
+    <tag k="old_name:ru:1975-1991" v="улица Нгуен Тхи Минь Хай"/>
+    <tag k="old_name:vi" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1865-1955" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1955-1975" v="Đường Pasteur"/>
+    <tag k="old_name:vi:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:zh" v="佩勒林路"/>
+    <tag k="old_name:zh:1865-1955" v="佩勒林路"/>
+    <tag k="old_name:zh:1955-1975" v="巴士德路"/>
+    <tag k="old_name:zh:1975-1991" v="阮氏明开路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35114072">
+    <nd ref="411919362"/>
+    <nd ref="10107064850"/>
+    <nd ref="7503285439"/>
+    <nd ref="6751232472"/>
+    <nd ref="411919358"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35114262">
+    <nd ref="2408528251"/>
+    <nd ref="12920957290"/>
+    <nd ref="411918767"/>
+    <nd ref="5778421275"/>
+    <nd ref="5467207442"/>
+    <nd ref="2907860298"/>
+    <nd ref="2408529960"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Công trường Công xã Paris"/>
+    <tag k="name:ar" v="ساحة بلدية باريس"/>
+    <tag k="name:be" v="Плошча Парыжскай Камуны"/>
+    <tag k="name:cjm-Latn" v="Kleng bhum Paris"/>
+    <tag k="name:en" v="Paris Commune Square"/>
+    <tag k="name:fr" v="Place de la Commune-de-Paris"/>
+    <tag k="name:id" v="Alun-alun Komune Paris"/>
+    <tag k="name:ms" v="Dataran Komune Paris"/>
+    <tag k="name:ru" v="Площадь Парижской Коммуны"/>
+    <tag k="name:vi-Hani" v="公場公社巴黎"/>
+    <tag k="name:zh" v="巴黎公社广场"/>
+    <tag k="name:zh-Hant" v="巴黎公社廣場"/>
+    <tag k="old_name:1902-1955" v="Place Pigneau de Béhaine"/>
+    <tag k="old_name:1955-1964" v="Công trường Hòa Bình"/>
+    <tag k="old_name:1964-1975" v="Công trường Tổng thống John F. Kennedy"/>
+    <tag k="old_name:en:1955-1964" v="Hoa Binh Square"/>
+    <tag k="old_name:en:1964-1975" v="President John F. Kennedy Square"/>
+    <tag k="old_name:fr:1902-1955" v="Place Pigneau de Béhaine"/>
+    <tag k="old_name:fr:1955-1964" v="Place Hoa Binh"/>
+    <tag k="old_name:fr:1964-1975" v="Place John F. Kennedy"/>
+    <tag k="old_name:vi:1955-1964" v="Công trường Hòa Bình"/>
+    <tag k="old_name:vi:1964-1975" v="Công trường Tổng thống John F. Kennedy"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35114629">
+    <nd ref="411918867"/>
+    <nd ref="6747216640"/>
+    <nd ref="12946458014"/>
+    <nd ref="13102762250"/>
+    <nd ref="411926196"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="1"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="motorcar" v="destination"/>
+    <tag k="name" v="Tôn Thất Ðạm"/>
+    <tag k="name:en" v="Ton That Dam Street"/>
+    <tag k="name:id" v="Jalan Ton That Dam"/>
+    <tag k="name:ru" v="улица Тон Тхат Дам"/>
+    <tag k="name:zh" v="尊室澹街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35114759">
+    <nd ref="411918235"/>
+    <nd ref="411918237"/>
+    <nd ref="411918296"/>
+    <nd ref="411918295"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 24 Thủ Khoa Huân"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="35114854">
+    <nd ref="411918803"/>
+    <nd ref="6747172989"/>
+    <nd ref="2036083465"/>
+    <nd ref="10709220663"/>
+    <nd ref="411925962"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 30 19:00-23:00)"/>
+    <tag k="name" v="Hai Bà Trưng"/>
+    <tag k="name:en" v="Hai Ba Trung Street"/>
+    <tag k="name:id" v="Jalan Hai Ba Trung"/>
+    <tag k="name:vi" v="Hai Bà Trưng"/>
+    <tag k="name:vi-Hani" v="塘𠄩婆徵"/>
+    <tag k="name:zh" v="二徵夫人路"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35114874">
+    <nd ref="411926505"/>
+    <nd ref="2899065688"/>
+    <nd ref="2899065691"/>
+    <tag k="access" v="yes"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Phan Bội Châu"/>
+    <tag k="name:id" v="Jalan Phan Boi Chau"/>
+    <tag k="name:ms" v="Jalan Phan Boi Chau"/>
+    <tag k="name:ru" v="улица Фан Бой Тяу"/>
+    <tag k="name:zh" v="潘培珠街"/>
+    <tag k="old_name" v="Rue Vénot"/>
+    <tag k="old_name:fr" v="Rue Vénot"/>
+    <tag k="old_name:vi" v="Đường Vénot"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="oneway:mofa" v="no"/>
+    <tag k="oneway:moped" v="no"/>
+    <tag k="oneway:motorcycle" v="no"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35114970">
+    <nd ref="411926702"/>
+    <nd ref="10828987444"/>
+    <nd ref="10828987447"/>
+    <nd ref="11578039941"/>
+    <nd ref="11578039944"/>
+    <nd ref="2907818487"/>
+    <nd ref="7498869242"/>
+    <nd ref="7498869236"/>
+    <nd ref="7498869235"/>
+    <nd ref="412073673"/>
+    <nd ref="2907818491"/>
+    <nd ref="1985346078"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Công trường Lam Sơn"/>
+    <tag k="name:en" v="Lam Son Square"/>
+    <tag k="name:fr" v="Place Lam Son"/>
+    <tag k="name:id" v="Alun-alun Lam Son"/>
+    <tag k="name:ja" v="ラムソン広場"/>
+    <tag k="name:ms" v="Dataran Lam Son"/>
+    <tag k="name:ru" v="Площадь Лам Сон"/>
+    <tag k="name:zh" v="蓝山广场"/>
+    <tag k="name:zh-Hant" v="藍山廣場"/>
+    <tag k="old_name" v="Place Augustin Foray"/>
+    <tag k="old_name:fr" v="Place Augustin Foray"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="35115028">
+    <nd ref="411925958"/>
+    <nd ref="411918577"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Thái Văn Lung"/>
+    <tag k="name:en" v="Thai Van Lung Street"/>
+    <tag k="name:ja" v="タイヴァンルン通り"/>
+    <tag k="name:vi" v="Thái Văn Lung"/>
+    <tag k="name:zh" v="泰文珑街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="120276777">
+    <nd ref="411926153"/>
+    <nd ref="7512761518"/>
+    <nd ref="411926620"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Hồ Tùng Mậu"/>
+    <tag k="name:en" v="Ho Tung Mau Street"/>
+    <tag k="name:id" v="Jalan Ho Tung Mau"/>
+    <tag k="name:ru" v="улица Хо Тунг Мау"/>
+    <tag k="name:vi" v="Hồ Tùng Mậu"/>
+    <tag k="name:zh" v="胡松茂街"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="oneway:mofa" v="no"/>
+    <tag k="oneway:moped" v="no"/>
+    <tag k="oneway:motorcycle" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="175542687">
+    <nd ref="10560232674"/>
+    <nd ref="10236343248"/>
+    <nd ref="11873554919"/>
+    <nd ref="12785300020"/>
+    <nd ref="10236343238"/>
+    <nd ref="10236362520"/>
+    <nd ref="10236362537"/>
+    <nd ref="1769277475"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Sa-Su 18:30-23:00)"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Street"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ms" v="Jalan Le Loi"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Rue Bonard"/>
+    <tag k="old_name:fr" v="Rue Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="186347711">
+    <nd ref="411926624"/>
+    <nd ref="7501050931"/>
+    <nd ref="411926201"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Nguyễn Du"/>
+    <tag k="name:en" v="Nguyen Du Street"/>
+    <tag k="name:vi" v="Nguyễn Du"/>
+    <tag k="name:zh" v="阮攸街"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="192923521">
+    <nd ref="2034589230"/>
+    <nd ref="7512761487"/>
+    <nd ref="411926620"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Tôn Thất Thiệp"/>
+    <tag k="name:en" v="Ton That Thiep Street"/>
+    <tag k="name:id" v="Jalan Ton That Thiep"/>
+    <tag k="name:ms" v="Jalan Ton That Thiep"/>
+    <tag k="name:ru" v="улица Тон Тхат Тхьеп"/>
+    <tag k="name:zh" v="尊室涉街"/>
+    <tag k="old_name" v="Rue Ohier"/>
+    <tag k="old_name:-1863" v="Rue n° 9"/>
+    <tag k="old_name:1863-1871" v="Rue de l'Église"/>
+    <tag k="old_name:1871-1955" v="Rue Ohier"/>
+    <tag k="old_name:en" v="Ohier Street"/>
+    <tag k="old_name:en:-1863" v="Street no. 9"/>
+    <tag k="old_name:en:1863-1871" v="Church Street"/>
+    <tag k="old_name:en:1871-1955" v="Ohier Street"/>
+    <tag k="old_name:fr" v="Rue Ohier"/>
+    <tag k="old_name:fr:-1865" v="Rue n° 9"/>
+    <tag k="old_name:fr:1863-1971" v="Rue de l'Église"/>
+    <tag k="old_name:fr:1871-1955" v="Rue Ohier"/>
+    <tag k="old_name:id" v="Jalan Ohier"/>
+    <tag k="old_name:id:-1863" v="Jalan No 9"/>
+    <tag k="old_name:id:1863-1871" v="Jalan Gereja"/>
+    <tag k="old_name:id:1871-1955" v="Jalan Ohier"/>
+    <tag k="old_name:ms" v="Jalan Ohier"/>
+    <tag k="old_name:ms:-1863" v="Jalan No. 9"/>
+    <tag k="old_name:ms:1863-1871" v="Jalan Gereja"/>
+    <tag k="old_name:ms:1871-1955" v="Jalan Ohier"/>
+    <tag k="old_name:ru" v="улица Оера"/>
+    <tag k="old_name:ru:-1863" v="улица № 9"/>
+    <tag k="old_name:ru:1863-1871" v="улица Церкви"/>
+    <tag k="old_name:ru:1871-1955" v="улица Оера"/>
+    <tag k="old_name:vi" v="Đường Ohier"/>
+    <tag k="old_name:vi:-1863" v="Đường số 9"/>
+    <tag k="old_name:vi:1863-1871" v="Đường l'Église"/>
+    <tag k="old_name:vi:1871-1955" v="Đường Ohier"/>
+    <tag k="old_name:zh" v="奥希尔路"/>
+    <tag k="old_name:zh:-1863" v="9号路"/>
+    <tag k="old_name:zh:1863-1871" v="教堂路"/>
+    <tag k="old_name:zh:1871-1955" v="奥希尔路"/>
+    <tag k="oneway" v="no"/>
+    <tag k="sorting_name" v="Tôn Thất Thiệp"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="193085735">
+    <nd ref="1769277433"/>
+    <nd ref="10236343252"/>
+    <nd ref="10236343257"/>
+    <nd ref="10236343236"/>
+    <nd ref="7498869314"/>
+    <nd ref="10560232671"/>
+    <nd ref="10560232676"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Sa-Su 18:30-23:00)"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Street"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ms" v="Jalan Le Loi"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Rue Bonard"/>
+    <tag k="old_name:fr" v="Rue Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="211405688">
+    <nd ref="411918577"/>
+    <nd ref="411925940"/>
+    <nd ref="4605180970"/>
+    <nd ref="4605175935"/>
+    <nd ref="411926596"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Đường Thái Văn Lung"/>
+    <tag k="name:en" v="Thai Van Lung Street"/>
+    <tag k="name:ja" v="タイヴァンルン通り"/>
+    <tag k="name:vi" v="Thái Văn Lung"/>
+    <tag k="name:zh" v="泰文珑街"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="215508254">
+    <nd ref="411919362"/>
+    <nd ref="9998001439"/>
+    <nd ref="10107064849"/>
+    <nd ref="11402829456"/>
+    <nd ref="10107064853"/>
+    <nd ref="1769277447"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motorcycle" v="no"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="267605893">
+    <nd ref="5737753350"/>
+    <nd ref="2379946604"/>
+    <nd ref="5737753349"/>
+    <nd ref="2379946616"/>
+    <nd ref="10704018457"/>
+    <nd ref="11281872815"/>
+    <nd ref="2730493477"/>
+    <tag k="highway" v="residential"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 30 19:00-23:00)"/>
+    <tag k="name" v="Hải Triều"/>
+    <tag k="name:en" v="Hai Trieu Street"/>
+    <tag k="name:zh" v="海潮街"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="267605899">
+    <nd ref="411926153"/>
+    <nd ref="5737753346"/>
+    <nd ref="411926407"/>
+    <nd ref="7915748072"/>
+    <nd ref="6747154747"/>
+    <nd ref="7520799021"/>
+    <nd ref="2730493477"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Hồ Tùng Mậu"/>
+    <tag k="name:en" v="Ho Tung Mau Street"/>
+    <tag k="name:id" v="Jalan Ho Tung Mau"/>
+    <tag k="name:ru" v="улица Хо Тунг Мау"/>
+    <tag k="name:vi" v="Hồ Tùng Mậu"/>
+    <tag k="name:zh" v="胡松茂街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="287132223">
+    <nd ref="2907818487"/>
+    <nd ref="5307201010"/>
+    <nd ref="2907818488"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Công trường Lam Sơn"/>
+    <tag k="name:en" v="Lam Son Square"/>
+    <tag k="name:fr" v="Place Lam Son"/>
+    <tag k="name:id" v="Alun-alun Lam Son"/>
+    <tag k="name:ja" v="ラムソン広場"/>
+    <tag k="name:ms" v="Dataran Lam Son"/>
+    <tag k="name:ru" v="Площадь Лам Сон"/>
+    <tag k="name:zh" v="蓝山广场"/>
+    <tag k="name:zh-Hant" v="藍山廣場"/>
+    <tag k="old_name" v="Place Augustin Foray"/>
+    <tag k="old_name:fr" v="Place Augustin Foray"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="319354271">
+    <nd ref="3257659068"/>
+    <nd ref="3257659069"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 74 Hai Bà Trưng"/>
+  </way>
+  <way id="320379105">
+    <nd ref="411926157"/>
+    <nd ref="11897178642"/>
+    <nd ref="11135427924"/>
+    <nd ref="7500135737"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lanes:motorcycle" v="1"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00; Apr 30 19:00-23:00)"/>
+    <tag k="motorcar" v="yes"/>
+    <tag k="motorcycle:lanes" v="||yes"/>
+    <tag k="name" v="Lê Thánh Tôn"/>
+    <tag k="name:en" v="Le Thanh Ton Street"/>
+    <tag k="name:fr" v="Rue Le Thanh Ton"/>
+    <tag k="name:id" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ja" v="レタントン通り"/>
+    <tag k="name:ms" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ru" v="улица Ле Тхань Тон"/>
+    <tag k="name:zh" v="黎圣宗路"/>
+    <tag k="old_name:-1955" v="Rue Lê-Loi"/>
+    <tag k="old_name:fr" v="Rue Lê-Loi"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="326848006">
+    <nd ref="411926393"/>
+    <nd ref="12485856845"/>
+    <nd ref="411926378"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Hai Bà Trưng"/>
+    <tag k="name:en" v="Hai Ba Trung Street"/>
+    <tag k="name:id" v="Jalan Hai Ba Trung"/>
+    <tag k="name:vi" v="Hai Bà Trưng"/>
+    <tag k="name:vi-Hani" v="塘𠄩婆徵"/>
+    <tag k="name:zh" v="二徵夫人路"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="326848020">
+    <nd ref="3335337345"/>
+    <nd ref="3335337343"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Nguyễn Thiệp"/>
+    <tag k="name:en" v="Nguyen Thiep Street"/>
+    <tag k="name:fr" v="Rue Nguyen Thiep"/>
+    <tag k="name:id" v="Jalan Nguyen Thiep"/>
+    <tag k="name:ms" v="Jalan Nguyen Thiep"/>
+    <tag k="name:ru" v="улица Нгуен Тхьеп"/>
+    <tag k="name:zh" v="阮浃路"/>
+  </way>
+  <way id="326848026">
+    <nd ref="411919045"/>
+    <nd ref="10710502793"/>
+    <nd ref="411919024"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Thi Sách"/>
+    <tag k="name:ja" v="ティーサック通り"/>
+    <tag k="name:vi" v="Thi Sách"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="326848027">
+    <nd ref="411919024"/>
+    <nd ref="10709212302"/>
+    <nd ref="9633019642"/>
+    <nd ref="2036083527"/>
+    <nd ref="411918805"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Thi Sách"/>
+    <tag k="name:en" v="Thi Sách Street"/>
+    <tag k="name:id" v="Jalan Thi Sach"/>
+    <tag k="name:ja" v="ティーサック通り"/>
+    <tag k="name:vi" v="Thi Sách"/>
+    <tag k="name:zh" v="诗索路"/>
+    <tag k="name:zh-Hant" v="詩索路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="326848030">
+    <nd ref="411919545"/>
+    <nd ref="1770305098"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Đông Du"/>
+    <tag k="name:en" v="Dong Du Street"/>
+    <tag k="name:id" v="Jalan Dong Du"/>
+    <tag k="name:ja" v="ドンユー通り"/>
+    <tag k="name:ms" v="Jalan Dong Du"/>
+    <tag k="name:ru" v="улица Донг Зу"/>
+    <tag k="name:zh" v="东游街"/>
+    <tag k="old_name" v="Thái Lập Thành"/>
+    <tag k="old_name:1871-1897" v="Rue Tu Duc"/>
+    <tag k="old_name:1897-1955" v="Rue Amiral Dupré"/>
+    <tag k="old_name:1955-1975" v="Thái Lập Thành"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="327181429">
+    <nd ref="411918803"/>
+    <nd ref="6747121884"/>
+    <nd ref="4488979654"/>
+    <nd ref="6747172985"/>
+    <nd ref="411918812"/>
+    <nd ref="4488979657"/>
+    <nd ref="4488979655"/>
+    <nd ref="10700118730"/>
+    <nd ref="10700118731"/>
+    <nd ref="411918810"/>
+    <nd ref="4488979658"/>
+    <nd ref="4488979656"/>
+    <nd ref="411918796"/>
+    <nd ref="10754326000"/>
+    <nd ref="6938141814"/>
+    <nd ref="2036083066"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Công trường Mê Linh"/>
+    <tag k="name:en" v="Me Linh Square"/>
+    <tag k="name:fr" v="Place Me Linh"/>
+    <tag k="name:vi" v="Công trường Mê Linh"/>
+    <tag k="name:zh" v="麊泠广场"/>
+    <tag k="old_name" v="Place Rigault de Genouilly"/>
+    <tag k="old_name:fr" v="Place Rigault de Genouilly"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="329878178">
+    <nd ref="411926594"/>
+    <nd ref="11753277697"/>
+    <nd ref="411926624"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Hai Bà Trưng"/>
+    <tag k="name:en" v="Hai Ba Trung Street"/>
+    <tag k="name:id" v="Jalan Hai Ba Trung"/>
+    <tag k="name:ja" v="ハイバーチュン通り"/>
+    <tag k="name:vi" v="Hai Bà Trưng"/>
+    <tag k="name:vi-Hani" v="塘𠄩婆徵"/>
+    <tag k="name:zh" v="二徵夫人路"/>
+    <tag k="parking" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="329878181">
+    <nd ref="411926380"/>
+    <nd ref="7500135660"/>
+    <nd ref="7500135653"/>
+    <nd ref="2043347017"/>
+    <nd ref="411926594"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="name" v="Đường Lý Tự Trọng"/>
+    <tag k="name:en" v="Ly Tu Trong Street"/>
+    <tag k="name:etymology" v="Lý Tự Trọng"/>
+    <tag k="name:etymology:wikidata" v="Q6711589"/>
+    <tag k="name:id" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ms" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ru" v="улица Ли Ты Чонг"/>
+    <tag k="name:vi" v="Lý Tự Trọng"/>
+    <tag k="name:zh" v="李自仲路"/>
+    <tag k="old_name" v="Gia Long"/>
+    <tag k="old_name:etymology" v="Gia Long"/>
+    <tag k="old_name:etymology:wikidata" v="Q210417"/>
+    <tag k="old_name:fr" v="Rue de la Grandière"/>
+    <tag k="old_name:vi" v="Gia Long"/>
+    <tag k="old_name:vi:etymology" v="Gia Long"/>
+    <tag k="old_name:vi:etymology:wikidata" v="Q210417"/>
+    <tag k="old_name:zh" v="嘉隆路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q108166873"/>
+  </way>
+  <way id="329878183">
+    <nd ref="411926696"/>
+    <nd ref="12117939940"/>
+    <nd ref="411926694"/>
+    <nd ref="11313988728"/>
+    <nd ref="2303320812"/>
+    <nd ref="11313988766"/>
+    <nd ref="5743072751"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="name" v="Nam Kỳ Khởi Nghĩa"/>
+    <tag k="name:ja" v="ナムキーコイギア通り"/>
+    <tag k="old_name" v="Công Lý"/>
+    <tag k="old_name:vi" v="Công Lý"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="329878184">
+    <nd ref="4649997168"/>
+    <nd ref="10107064856"/>
+    <nd ref="10107064857"/>
+    <nd ref="2032267525"/>
+    <nd ref="11782602584"/>
+    <nd ref="10236343258"/>
+    <nd ref="7503000199"/>
+    <nd ref="13235930767"/>
+    <nd ref="7503285531"/>
+    <nd ref="12212093091"/>
+    <nd ref="6747284156"/>
+    <nd ref="411917839"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="name" v="Nam Kỳ Khởi Nghĩa"/>
+    <tag k="name:ja" v="ナムキーコイギア通り"/>
+    <tag k="old_name" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="old_name:fr" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="old_name:vi" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="329878186">
+    <nd ref="411919193"/>
+    <nd ref="11540373964"/>
+    <nd ref="7502330343"/>
+    <nd ref="7502330350"/>
+    <nd ref="2043347100"/>
+    <nd ref="9403108733"/>
+    <nd ref="2043347112"/>
+    <nd ref="7501050996"/>
+    <nd ref="7502310177"/>
+    <nd ref="411919306"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Pasteur"/>
+    <tag k="name:en" v="Pasteur Street"/>
+    <tag k="name:fr" v="Rue Pasteur"/>
+    <tag k="name:id" v="Jalan Pasteur"/>
+    <tag k="name:ms" v="Jalan Pasteur"/>
+    <tag k="name:ru" v="улица Пастера"/>
+    <tag k="name:zh" v="巴斯德路"/>
+    <tag k="old_name" v="Rue Pellerin"/>
+    <tag k="old_name:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:1955-1975" v="Pasteur"/>
+    <tag k="old_name:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:en" v="Pellerin Street"/>
+    <tag k="old_name:en:1865-1955" v="Pellerin Street"/>
+    <tag k="old_name:en:1955-1975" v="Pasteur Street"/>
+    <tag k="old_name:en:1975-1991" v="Nguyen Thi Minh Khai Street"/>
+    <tag k="old_name:fr" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1955-1975" v="Rue Pasteur"/>
+    <tag k="old_name:fr:1975-1991" v="Rue Nguyen Thi Minh Khai"/>
+    <tag k="old_name:id" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1865-1955" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1955-1975" v="Jalan Pasteur"/>
+    <tag k="old_name:id:1975-1991" v="Jalan Nguyen Thi Minh Khai"/>
+    <tag k="old_name:ru" v="улица Пельрена"/>
+    <tag k="old_name:ru:1865-1955" v="улица Пельрена"/>
+    <tag k="old_name:ru:1955-1975" v="улица Пастера"/>
+    <tag k="old_name:ru:1975-1991" v="улица Нгуен Тхи Минь Хай"/>
+    <tag k="old_name:vi" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1865-1955" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1955-1975" v="Đường Pasteur"/>
+    <tag k="old_name:vi:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:zh" v="佩勒林路"/>
+    <tag k="old_name:zh:1865-1955" v="佩勒林路"/>
+    <tag k="old_name:zh:1955-1975" v="巴士德路"/>
+    <tag k="old_name:zh:1975-1991" v="阮氏明开路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="341504312">
+    <nd ref="10560232675"/>
+    <nd ref="10560232673"/>
+    <nd ref="7500135744"/>
+    <nd ref="12785300021"/>
+    <nd ref="6534620924"/>
+    <nd ref="6534620913"/>
+    <nd ref="2034589230"/>
+    <nd ref="411926158"/>
+    <nd ref="3490015097"/>
+    <nd ref="7520799060"/>
+    <nd ref="411917881"/>
+    <nd ref="5737753350"/>
+    <nd ref="411918328"/>
+    <nd ref="5247691967"/>
+    <nd ref="6747041331"/>
+    <nd ref="2036083533"/>
+    <tag k="alt_name:vi" v="Đại lộ Nguyễn Huệ"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Sa-Su 18:30-23:00)"/>
+    <tag k="name" v="Nguyễn Huệ"/>
+    <tag k="name:en" v="Nguyen Hue Boulevard"/>
+    <tag k="name:fr" v="Boulevard Nguyen Hue"/>
+    <tag k="name:id" v="Jalan Nguyen Hue"/>
+    <tag k="name:ja" v="グエンフエ通り"/>
+    <tag k="name:ms" v="Jalan Nguyen Hue"/>
+    <tag k="name:ru" v="улица Нгуен Хуе"/>
+    <tag k="name:zh" v="阮惠路"/>
+    <tag k="old_name" v="Boulevard Charner"/>
+    <tag k="old_name:fr" v="Boulevard Charner"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking" v="no"/>
+    <tag k="sidewalk" v="right"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="341508364">
+    <nd ref="411917880"/>
+    <nd ref="10700203392"/>
+    <nd ref="5735511414"/>
+    <nd ref="10700203390"/>
+    <nd ref="411925937"/>
+    <nd ref="10700203389"/>
+    <nd ref="10736469789"/>
+    <nd ref="2036082855"/>
+    <nd ref="411918796"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Ngô Ðức Kế"/>
+    <tag k="name:en" v="Ngo Duc Ke Street"/>
+    <tag k="name:id" v="Jalan Ngo Duc Ke"/>
+    <tag k="name:ja" v="ゴドゥクケ通り"/>
+    <tag k="name:ms" v="Jalan Ngo Duc Ke"/>
+    <tag k="name:ru" v="улица Нго Дык Ке"/>
+    <tag k="name:zh" v="吴德计路"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="377881079">
+    <nd ref="2036083168"/>
+    <nd ref="5247691966"/>
+    <nd ref="5247691973"/>
+    <nd ref="411917880"/>
+    <nd ref="10700203393"/>
+    <nd ref="6534599271"/>
+    <nd ref="2034589236"/>
+    <nd ref="6534620912"/>
+    <nd ref="3335337343"/>
+    <nd ref="6534620921"/>
+    <nd ref="3490015104"/>
+    <nd ref="6534620932"/>
+    <nd ref="10560232674"/>
+    <nd ref="10560232676"/>
+    <tag k="alt_name:vi" v="Đại lộ Nguyễn Huệ"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Sa-Su 18:30-23:00)"/>
+    <tag k="name" v="Nguyễn Huệ"/>
+    <tag k="name:en" v="Nguyen Hue Boulevard"/>
+    <tag k="name:fr" v="Boulevard Nguyen Hue"/>
+    <tag k="name:id" v="Jalan Nguyen Hue"/>
+    <tag k="name:ja" v="グエンフエ通り"/>
+    <tag k="name:ms" v="Jalan Nguyen Hue"/>
+    <tag k="name:ru" v="улица Нгуен Хуе"/>
+    <tag k="name:zh" v="阮惠路"/>
+    <tag k="old_name" v="Boulevard Charner"/>
+    <tag k="old_name:fr" v="Boulevard Charner"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="parking" v="no"/>
+    <tag k="sidewalk" v="right"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="465309061">
+    <nd ref="411926201"/>
+    <nd ref="12721904608"/>
+    <nd ref="1771302992"/>
+    <nd ref="5467207443"/>
+    <nd ref="7513216533"/>
+    <nd ref="411918775"/>
+    <nd ref="411918773"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Công trường Công xã Paris"/>
+    <tag k="name:ar" v="ساحة بلدية باريس"/>
+    <tag k="name:be" v="Плошча Парыжскай Камуны"/>
+    <tag k="name:cjm-Latn" v="Kleng bhum Paris"/>
+    <tag k="name:en" v="Paris Commune Square"/>
+    <tag k="name:fr" v="Place de la Commune-de-Paris"/>
+    <tag k="name:id" v="Alun-alun Komune Paris"/>
+    <tag k="name:ms" v="Dataran Komune Paris"/>
+    <tag k="name:ru" v="Площадь Парижской Коммуны"/>
+    <tag k="name:vi-Hani" v="公場公社巴黎"/>
+    <tag k="name:zh" v="巴黎公社广场"/>
+    <tag k="name:zh-Hant" v="巴黎公社廣場"/>
+    <tag k="old_name:1902-1955" v="Place Pigneau de Béhaine"/>
+    <tag k="old_name:1955-1964" v="Công trường Hòa Bình"/>
+    <tag k="old_name:1964-1975" v="Công trường Tổng thống John F. Kennedy"/>
+    <tag k="old_name:en:1955-1964" v="Hoa Binh Square"/>
+    <tag k="old_name:en:1964-1975" v="President John F. Kennedy Square"/>
+    <tag k="old_name:fr:1902-1955" v="Place Pigneau de Béhaine"/>
+    <tag k="old_name:fr:1955-1964" v="Place Hoa Binh"/>
+    <tag k="old_name:fr:1964-1975" v="Place John F. Kennedy"/>
+    <tag k="old_name:vi:1955-1964" v="Công trường Hòa Bình"/>
+    <tag k="old_name:vi:1964-1975" v="Công trường Tổng thống John F. Kennedy"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="465567592">
+    <nd ref="4605174337"/>
+    <nd ref="4605174338"/>
+    <nd ref="4605174339"/>
+    <nd ref="4605168359"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 15B Đường Lê Thánh Tôn"/>
+    <tag k="name:ja" v="レタントン通り15B路地"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="465567595">
+    <nd ref="4605174338"/>
+    <nd ref="4605172844"/>
+    <nd ref="6938221609"/>
+    <nd ref="12600101411"/>
+    <nd ref="6938221608"/>
+    <nd ref="4605172845"/>
+    <nd ref="4605172846"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 15B Lê Thánh Tôn"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="465567669">
+    <nd ref="4605172845"/>
+    <nd ref="4605172855"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 15B Lê Thánh Tôn"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="465567858">
+    <nd ref="10713483981"/>
+    <nd ref="4605175933"/>
+    <nd ref="4605175934"/>
+    <tag k="highway" v="residential"/>
+    <tag k="motorcar" v="destination"/>
+    <tag k="name" v="Hẻm 17 Đường Thái Văn Lung"/>
+    <tag k="name:ja" v="タイヴァンルン通り17路地"/>
+  </way>
+  <way id="465568230">
+    <nd ref="4605175933"/>
+    <nd ref="4605180971"/>
+    <nd ref="4605181279"/>
+    <nd ref="4605177117"/>
+    <nd ref="4605181153"/>
+    <nd ref="4605181280"/>
+    <nd ref="5742669198"/>
+    <nd ref="4605175934"/>
+    <tag k="highway" v="residential"/>
+    <tag k="motorcar" v="destination"/>
+    <tag k="name" v="Hẻm 8A Đường Thái Văn Lung"/>
+    <tag k="name:ja" v="タイヴァンルン通り8A路地"/>
+  </way>
+  <way id="465568319">
+    <nd ref="10713483981"/>
+    <nd ref="4605319668"/>
+    <nd ref="4605178539"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 15B Đường Lê Thánh Tôn"/>
+    <tag k="name:ja" v="レタントン通り15B路地"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="465568523">
+    <nd ref="4605180970"/>
+    <nd ref="12518027091"/>
+    <nd ref="5742669198"/>
+    <nd ref="4605180971"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Hẻm 8A Đường Thái Văn Lung"/>
+    <tag k="name:ja" v="タイヴァンルン通り8A路地"/>
+  </way>
+  <way id="465586895">
+    <nd ref="4605174338"/>
+    <nd ref="4605319047"/>
+    <nd ref="4605178539"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 15B Đường Lê Thánh Tôn"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="465586967">
+    <nd ref="4605168359"/>
+    <nd ref="10713542940"/>
+    <nd ref="4605319667"/>
+    <nd ref="4605319047"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 8A Thái Văn Lung"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="605468831">
+    <nd ref="411926043"/>
+    <nd ref="12111726048"/>
+    <nd ref="12123468100"/>
+    <nd ref="12123537705"/>
+    <nd ref="10708583784"/>
+    <nd ref="411918577"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Nguyễn Siêu"/>
+    <tag k="name:en" v="Nguyễn Siêu Street"/>
+    <tag k="name:id" v="Jalan Nguyen Sieu"/>
+    <tag k="name:vi" v="Nguyễn Siêu"/>
+    <tag k="name:zh" v="阮超路"/>
+    <tag k="parking:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="621155755">
+    <nd ref="411919580"/>
+    <nd ref="6111679647"/>
+    <nd ref="2034589236"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Mạc Thị Bưởi"/>
+    <tag k="name:en" v="Mac Thi Buoi Street"/>
+    <tag k="name:id" v="Jalan Mac Thi Buoi"/>
+    <tag k="name:ms" v="Jalan Mac Thi Buoi"/>
+    <tag k="name:ru" v="улица Мак Тхи Быой"/>
+    <tag k="name:zh" v="莫氏布路"/>
+  </way>
+  <way id="666609822">
+    <nd ref="411919580"/>
+    <nd ref="5735791227"/>
+    <nd ref="11140371367"/>
+    <nd ref="411926031"/>
+    <nd ref="10700203391"/>
+    <nd ref="411925937"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Ðồng Khởi"/>
+    <tag k="name:en" v="Dong Khoi Street"/>
+    <tag k="name:fr" v="Rue Dong Khoi"/>
+    <tag k="name:id" v="Jalan Dong Khoi"/>
+    <tag k="name:ja" v="ドンコイ通り"/>
+    <tag k="name:ms" v="Jalan Dong Khoi"/>
+    <tag k="name:ru" v="улица Донг Хой"/>
+    <tag k="name:vi" v="Đồng Khởi"/>
+    <tag k="name:zh" v="同起路"/>
+    <tag k="old_name" v="Tự Do"/>
+    <tag k="old_name:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:1954-1975" v="Tự Do"/>
+    <tag k="old_name:fr" v="Rue Catinat"/>
+    <tag k="old_name:fr:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:fr:1954-1975" v="Rue Tu Do"/>
+    <tag k="old_name:id" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:id:1864-1954" v="Jalan Catinat"/>
+    <tag k="old_name:id:1954-1975" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:ru" v="улица Ты Зо (Свободы)"/>
+    <tag k="old_name:vi" v="Tự Do"/>
+    <tag k="old_name:zh" v="自由路"/>
+    <tag k="old_name:zh:1864-1954" v="卡迪那路"/>
+    <tag k="old_name:zh:1954-1975" v="自由路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="716065020">
+    <nd ref="411926412"/>
+    <nd ref="7502727863"/>
+    <nd ref="11313988755"/>
+    <nd ref="7502727869"/>
+    <nd ref="11314016769"/>
+    <nd ref="5743072751"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="name" v="Đường Lý Tự Trọng"/>
+    <tag k="name:en" v="Ly Tu Trong Street"/>
+    <tag k="name:id" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ms" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ru" v="улица Ли Ты Чонг"/>
+    <tag k="name:vi" v="Lý Tự Trọng"/>
+    <tag k="name:zh" v="李自仲路"/>
+    <tag k="old_name" v="Gia Long"/>
+    <tag k="old_name:fr" v="Rue de la Grandière"/>
+    <tag k="old_name:vi" v="Gia Long"/>
+    <tag k="old_name:zh" v="嘉隆路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="718488145">
+    <nd ref="6747172989"/>
+    <nd ref="7902006421"/>
+    <nd ref="10709220677"/>
+    <nd ref="6747172988"/>
+    <nd ref="6747172987"/>
+    <nd ref="10709220682"/>
+    <nd ref="6747172986"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="40"/>
+    <tag k="name" v="Công trường Mê Linh"/>
+    <tag k="name:en" v="Me Linh Square"/>
+    <tag k="name:fr" v="Place Me Linh"/>
+    <tag k="name:vi" v="Công trường Mê Linh"/>
+    <tag k="name:zh" v="麊泠广场"/>
+    <tag k="old_name" v="Place Rigault de Genouilly"/>
+    <tag k="old_name:fr" v="Place Rigault de Genouilly"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="718491626">
+    <nd ref="6747199447"/>
+    <nd ref="6747199446"/>
+    <nd ref="6747199445"/>
+    <nd ref="9709840998"/>
+    <nd ref="2036082855"/>
+    <nd ref="10754326001"/>
+    <nd ref="6747199443"/>
+    <nd ref="6747199442"/>
+    <nd ref="2036083610"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="40"/>
+    <tag k="name" v="Công trường Mê Linh"/>
+    <tag k="name:en" v="Me Linh Square"/>
+    <tag k="name:fr" v="Place Me Linh"/>
+    <tag k="name:vi" v="Công trường Mê Linh"/>
+    <tag k="name:zh" v="麊泠广场"/>
+    <tag k="old_name" v="Place Rigault de Genouilly"/>
+    <tag k="old_name:fr" v="Place Rigault de Genouilly"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="723876670">
+    <nd ref="6789206007"/>
+    <nd ref="6789206004"/>
+    <nd ref="6789206006"/>
+    <tag k="highway" v="service"/>
+    <tag k="motorcar" v="destination"/>
+    <tag k="name" v="Hẻm 63 Pasteur"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="724384520">
+    <nd ref="411926586"/>
+    <nd ref="7512742675"/>
+    <nd ref="6793473874"/>
+    <nd ref="411926455"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Tôn Thất Thiệp"/>
+    <tag k="name:en" v="Ton That Thiep Street"/>
+    <tag k="name:id" v="Jalan Ton That Thiep"/>
+    <tag k="name:ms" v="Jalan Ton That Thiep"/>
+    <tag k="name:ru" v="улица Тон Тхат Тхьеп"/>
+    <tag k="name:zh" v="尊室涉街"/>
+    <tag k="old_name" v="Rue Ohier"/>
+    <tag k="old_name:-1863" v="Rue n° 9"/>
+    <tag k="old_name:1863-1871" v="Rue de l'Église"/>
+    <tag k="old_name:1871-1955" v="Rue Ohier"/>
+    <tag k="old_name:en" v="Ohier Street"/>
+    <tag k="old_name:en:-1863" v="Street no. 9"/>
+    <tag k="old_name:en:1863-1871" v="Church Street"/>
+    <tag k="old_name:en:1871-1955" v="Ohier Street"/>
+    <tag k="old_name:fr" v="Rue Ohier"/>
+    <tag k="old_name:fr:-1865" v="Rue n° 9"/>
+    <tag k="old_name:fr:1863-1971" v="Rue de l'Église"/>
+    <tag k="old_name:fr:1871-1955" v="Rue Ohier"/>
+    <tag k="old_name:id" v="Jalan Ohier"/>
+    <tag k="old_name:id:-1863" v="Jalan No 9"/>
+    <tag k="old_name:id:1863-1871" v="Jalan Gereja"/>
+    <tag k="old_name:id:1871-1955" v="Jalan Ohier"/>
+    <tag k="old_name:ms" v="Jalan Ohier"/>
+    <tag k="old_name:ms:-1863" v="Jalan No. 9"/>
+    <tag k="old_name:ms:1863-1871" v="Jalan Gereja"/>
+    <tag k="old_name:ms:1871-1955" v="Jalan Ohier"/>
+    <tag k="old_name:ru" v="улица Оера"/>
+    <tag k="old_name:ru:-1863" v="улица № 9"/>
+    <tag k="old_name:ru:1863-1871" v="улица Церкви"/>
+    <tag k="old_name:ru:1871-1955" v="улица Оера"/>
+    <tag k="old_name:vi" v="Đường Ohier"/>
+    <tag k="old_name:vi:-1863" v="Đường số 9"/>
+    <tag k="old_name:vi:1863-1871" v="Đường l'Église"/>
+    <tag k="old_name:vi:1871-1955" v="Đường Ohier"/>
+    <tag k="old_name:zh" v="奥希尔路"/>
+    <tag k="old_name:zh:-1863" v="9号路"/>
+    <tag k="old_name:zh:1863-1871" v="教堂路"/>
+    <tag k="old_name:zh:1871-1955" v="奥希尔路"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="oneway:mofa" v="no"/>
+    <tag k="oneway:moped" v="no"/>
+    <tag k="oneway:motorcycle" v="no"/>
+    <tag k="sorting_name" v="Tôn Thất Thiệp"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="724391099">
+    <nd ref="411919215"/>
+    <nd ref="6789206000"/>
+    <nd ref="7502727952"/>
+    <nd ref="6753854478"/>
+    <nd ref="411926545"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Lê Thánh Tôn"/>
+    <tag k="name:en" v="Le Thanh Ton Street"/>
+    <tag k="name:fr" v="Rue Le Thanh Ton"/>
+    <tag k="name:id" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ms" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ru" v="улица Ле Тхань Тон"/>
+    <tag k="name:zh" v="黎圣宋街"/>
+    <tag k="official_name" v="Đường Lê Thánh Tôn"/>
+    <tag k="old_name:-1955" v="Rue Lê-Loi"/>
+    <tag k="old_name:fr" v="Rue Lê-Loi"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="732571882">
+    <nd ref="2408529960"/>
+    <nd ref="11537242391"/>
+    <nd ref="7501050904"/>
+    <nd ref="411919306"/>
+    <nd ref="7502330534"/>
+    <nd ref="7502330531"/>
+    <nd ref="6753854476"/>
+    <nd ref="411926696"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Nguyễn Du"/>
+    <tag k="name:en" v="Nguyen Du Street"/>
+    <tag k="name:vi" v="Nguyễn Du"/>
+    <tag k="name:zh" v="阮攸街"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="747231131">
+    <nd ref="411919306"/>
+    <nd ref="7501020284"/>
+    <nd ref="7502330560"/>
+    <nd ref="6315539756"/>
+    <nd ref="4605453644"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Pasteur"/>
+    <tag k="name:en" v="Pasteur Street"/>
+    <tag k="name:fr" v="Rue Pasteur"/>
+    <tag k="name:id" v="Jalan Pasteur"/>
+    <tag k="name:ms" v="Jalan Pasteur"/>
+    <tag k="name:ru" v="улица Пастера"/>
+    <tag k="name:zh" v="巴斯德路"/>
+    <tag k="old_name" v="Rue Pellerin"/>
+    <tag k="old_name:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:1955-1975" v="Pasteur"/>
+    <tag k="old_name:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:en" v="Pellerin Street"/>
+    <tag k="old_name:en:1865-1955" v="Pellerin Street"/>
+    <tag k="old_name:en:1955-1975" v="Pasteur Street"/>
+    <tag k="old_name:en:1975-1991" v="Nguyen Thi Minh Khai Street"/>
+    <tag k="old_name:fr" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1955-1975" v="Rue Pasteur"/>
+    <tag k="old_name:fr:1975-1991" v="Rue Nguyen Thi Minh Khai"/>
+    <tag k="old_name:id" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1865-1955" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1955-1975" v="Jalan Pasteur"/>
+    <tag k="old_name:id:1975-1991" v="Jalan Nguyen Thi Minh Khai"/>
+    <tag k="old_name:ru" v="улица Пельрена"/>
+    <tag k="old_name:ru:1865-1955" v="улица Пельрена"/>
+    <tag k="old_name:ru:1955-1975" v="улица Пастера"/>
+    <tag k="old_name:ru:1975-1991" v="улица Нгуен Тхи Минь Хай"/>
+    <tag k="old_name:vi" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1865-1955" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1955-1975" v="Đường Pasteur"/>
+    <tag k="old_name:vi:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:zh" v="佩勒林路"/>
+    <tag k="old_name:zh:1865-1955" v="佩勒林路"/>
+    <tag k="old_name:zh:1955-1975" v="巴士德路"/>
+    <tag k="old_name:zh:1975-1991" v="阮氏明开路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="758856170">
+    <nd ref="411919358"/>
+    <nd ref="2032267525"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Nam Kỳ Khởi Nghĩa"/>
+    <tag k="name:ja" v="ナムキーコイギア通り"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="758856171">
+    <nd ref="411926412"/>
+    <nd ref="5763135357"/>
+    <nd ref="411925850"/>
+    <nd ref="411918830"/>
+    <tag k="highway" v="residential"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Nguyễn Trung Trực"/>
+    <tag k="name:en" v="Nguyen Trung Truc Street"/>
+    <tag k="name:id" v="Jalan Nguyen Trung Truc"/>
+    <tag k="name:ru" v="улица Нгуен Чунг Чык"/>
+    <tag k="name:zh" v="阮忠直街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="761150515">
+    <nd ref="6859935900"/>
+    <nd ref="2408529960"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Nguyễn Du"/>
+    <tag k="name:en" v="Nguyen Du Street"/>
+    <tag k="name:vi" v="Nguyễn Du"/>
+    <tag k="name:zh" v="阮攸街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="764138307">
+    <nd ref="411926196"/>
+    <nd ref="411926586"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Tôn Thất Ðạm"/>
+    <tag k="name:en" v="Ton That Dam Street"/>
+    <tag k="name:id" v="Jalan Ton That Dam"/>
+    <tag k="name:ru" v="улица Тон Тхат Дам"/>
+    <tag k="name:zh" v="尊室澹街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="801950672">
+    <nd ref="11893045332"/>
+    <nd ref="11893045333"/>
+    <nd ref="7501020283"/>
+    <nd ref="7501050885"/>
+    <nd ref="11893045334"/>
+    <nd ref="7501020284"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 178 Pasteur"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="801950680">
+    <nd ref="7501050931"/>
+    <nd ref="7501050929"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 59 Nguyễn Du"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="802157437">
+    <nd ref="7503285430"/>
+    <nd ref="7503285429"/>
+    <nd ref="411919474"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 66 Huỳnh Thúc Kháng"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="803279638">
+    <nd ref="12181641731"/>
+    <nd ref="12920957278"/>
+    <nd ref="6858588490"/>
+    <nd ref="6858588489"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="6"/>
+    <tag k="name" v="Lê Duẩn"/>
+    <tag k="name:en" v="Le Duan Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Duan"/>
+    <tag k="name:id" v="Jalan Le Duan"/>
+    <tag k="name:ms" v="Jalan Le Duan"/>
+    <tag k="name:ru" v="улица Ле Зуан"/>
+    <tag k="name:zh" v="黎笋路"/>
+    <tag k="official_name" v="Đường Lê Duẩn"/>
+    <tag k="old_name" v="Đại lộ Thống Nhất"/>
+    <tag k="old_name:1871-1955" v="Boulevard Norodom"/>
+    <tag k="old_name:1955-1975" v="Đại lộ Thống Nhất"/>
+    <tag k="old_name:en" v="Thong Nhat Boulevard"/>
+    <tag k="old_name:en:1871-1955" v="Norodom Boulevard"/>
+    <tag k="old_name:en:1955-1975" v="Thong Nhat Boulevard"/>
+    <tag k="old_name:fr" v="Boulevard Thong Nhat"/>
+    <tag k="old_name:fr:1871-1955" v="Boulevard Norodom"/>
+    <tag k="old_name:fr:1955-1975" v="Boulevard Thong Nhat"/>
+    <tag k="old_name:id" v="Jalan Thong Nhat"/>
+    <tag k="old_name:id:1871-1955" v="Jalan Norodom"/>
+    <tag k="old_name:id:1955-1975" v="Jalan Thong Nhat (Reunifikasi)"/>
+    <tag k="old_name:km:1871-1955" v="មហាវិថីនរោត្តម"/>
+    <tag k="old_name:ru" v="булварь Тхонг Ньят"/>
+    <tag k="old_name:ru:1871-1955" v="булварь Нородома"/>
+    <tag k="old_name:ru:1955-1975" v="булварь Тхонг Ньят"/>
+    <tag k="old_name:th:1871-1955" v="ถนนนโรดม"/>
+    <tag k="old_name:zh" v="统一大路"/>
+    <tag k="old_name:zh:1871-1955" v="诺罗敦大路"/>
+    <tag k="old_name:zh:1955-1975" v="统一大路"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="804925972">
+    <nd ref="7529106253"/>
+    <nd ref="7529106252"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 76 Đường Hai Bà Trưng"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="828323704">
+    <nd ref="411925956"/>
+    <nd ref="3451232672"/>
+    <nd ref="7529106402"/>
+    <nd ref="9859389475"/>
+    <nd ref="5743072763"/>
+    <nd ref="10716973337"/>
+    <nd ref="4605168357"/>
+    <nd ref="7529106315"/>
+    <nd ref="411926596"/>
+    <nd ref="411926498"/>
+    <nd ref="5743072756"/>
+    <nd ref="411926701"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="name" v="Đường Lê Thánh Tôn"/>
+    <tag k="name:en" v="Le Thanh Ton Street"/>
+    <tag k="name:fr" v="Rue Lê Thanh Ton"/>
+    <tag k="name:id" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ja" v="レタントン通り"/>
+    <tag k="name:ms" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ru" v="улица Ле Тхань Тон"/>
+    <tag k="name:zh" v="黎圣宋街"/>
+    <tag k="old_name:-1955" v="Rue Lê-Loi"/>
+    <tag k="old_name:fr" v="Rue Lê-Loi"/>
+    <tag k="old_name:zh" v="黎利路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="846835883">
+    <nd ref="6747172986"/>
+    <nd ref="7902006416"/>
+    <nd ref="7902006418"/>
+    <nd ref="10754326002"/>
+    <nd ref="7902006417"/>
+    <nd ref="6747199447"/>
+    <tag k="highway" v="residential"/>
+    <tag k="maxspeed" v="40"/>
+    <tag k="name" v="Công trường Mê Linh"/>
+    <tag k="name:en" v="Me Linh Square"/>
+    <tag k="name:fr" v="Place Me Linh"/>
+    <tag k="name:vi" v="Công trường Mê Linh"/>
+    <tag k="name:zh" v="麊泠广场"/>
+    <tag k="old_name" v="Place Rigault de Genouilly"/>
+    <tag k="old_name:fr" v="Place Rigault de Genouilly"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="863689512">
+    <nd ref="411926378"/>
+    <nd ref="411926702"/>
+    <nd ref="10828987446"/>
+    <nd ref="3257659069"/>
+    <nd ref="11753277696"/>
+    <nd ref="6938157974"/>
+    <nd ref="411926701"/>
+    <tag k="highway" v="primary"/>
+    <tag k="name" v="Đường Hai Bà Trưng"/>
+    <tag k="name:en" v="Hai Ba Trung Street"/>
+    <tag k="name:id" v="Jalan Hai Ba Trung"/>
+    <tag k="name:ja" v="ハイバーチュン通り"/>
+    <tag k="name:vi" v="Hai Bà Trưng"/>
+    <tag k="name:vi-Hani" v="塘𠄩婆徵"/>
+    <tag k="name:zh" v="二徵夫人路"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="900641048">
+    <nd ref="2392496461"/>
+    <nd ref="12506482377"/>
+    <nd ref="6789206006"/>
+    <tag k="highway" v="service"/>
+    <tag k="motorcar" v="destination"/>
+    <tag k="name" v="Hẻm 63 Pasteur"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="1019513541">
+    <nd ref="9403108730"/>
+    <nd ref="11534254621"/>
+    <nd ref="9403108732"/>
+    <nd ref="9403108731"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 144 Pasteur"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="1056576715">
+    <nd ref="10560232675"/>
+    <nd ref="10264812159"/>
+    <nd ref="12243543183"/>
+    <nd ref="9765777686"/>
+    <nd ref="9608426541"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motorcycle" v="no"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1056576716">
+    <nd ref="10560232675"/>
+    <nd ref="10264812158"/>
+    <nd ref="9765777687"/>
+    <nd ref="9708695734"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1058069710">
+    <nd ref="411926596"/>
+    <nd ref="7529106293"/>
+    <nd ref="411921534"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Đường Thái Văn Lung"/>
+    <tag k="name:en" v="Thai Van Lung Street"/>
+    <tag k="name:ja" v="タイヴァンルン通り"/>
+    <tag k="name:vi" v="Thái Văn Lung"/>
+    <tag k="name:zh" v="泰文珑街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1058457351">
+    <nd ref="4605175934"/>
+    <nd ref="11434400040"/>
+    <tag k="highway" v="service"/>
+    <tag k="motorcar" v="no"/>
+    <tag k="name" v="Hẻm 17 Đường Thái Văn Lung"/>
+    <tag k="name:ja" v="タイヴァンルン通り17路地"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="1084999642">
+    <nd ref="9941802076"/>
+    <nd ref="9941802077"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 24 Đường Đông Du"/>
+  </way>
+  <way id="1122280205">
+    <nd ref="2043347015"/>
+    <nd ref="11534254624"/>
+    <nd ref="5743072752"/>
+    <nd ref="6534620997"/>
+    <nd ref="2907864527"/>
+    <nd ref="10197901323"/>
+    <nd ref="6534620936"/>
+    <nd ref="6534620987"/>
+    <nd ref="10560232675"/>
+    <tag k="alt_name:vi" v="Đại lộ Nguyễn Huệ"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Sa-Su 18:30-23:00)"/>
+    <tag k="name" v="Nguyễn Huệ"/>
+    <tag k="name:en" v="Nguyen Hue Boulevard"/>
+    <tag k="name:fr" v="Boulevard Nguyen Hue"/>
+    <tag k="name:id" v="Jalan Nguyen Hue"/>
+    <tag k="name:ja" v="グエンフエ通り"/>
+    <tag k="name:ms" v="Jalan Nguyen Hue"/>
+    <tag k="name:ru" v="улица Нгуен Хуе"/>
+    <tag k="name:zh" v="阮惠路"/>
+    <tag k="old_name" v="Boulevard Charner"/>
+    <tag k="old_name:fr" v="Boulevard Charner"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="right"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1122280206">
+    <nd ref="10560232676"/>
+    <nd ref="6534620990"/>
+    <nd ref="6534620993"/>
+    <nd ref="6534620996"/>
+    <nd ref="7498869318"/>
+    <tag k="alt_name:vi" v="Đại lộ Nguyễn Huệ"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Sa-Su 18:30-23:00)"/>
+    <tag k="name" v="Nguyễn Huệ"/>
+    <tag k="name:en" v="Nguyen Hue Boulevard"/>
+    <tag k="name:fr" v="Boulevard Nguyen Hue"/>
+    <tag k="name:id" v="Jalan Nguyen Hue"/>
+    <tag k="name:ja" v="グエンフエ通り"/>
+    <tag k="name:ms" v="Jalan Nguyen Hue"/>
+    <tag k="name:ru" v="улица Нгуен Хуе"/>
+    <tag k="name:zh" v="阮惠路"/>
+    <tag k="old_name" v="Boulevard Charner"/>
+    <tag k="old_name:fr" v="Boulevard Charner"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="right"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1128344411">
+    <nd ref="10558393145"/>
+    <nd ref="11221021746"/>
+    <nd ref="11221021747"/>
+    <nd ref="10558393146"/>
+    <nd ref="10315805790"/>
+    <nd ref="10315839947"/>
+    <nd ref="10315805798"/>
+    <nd ref="12785555652"/>
+    <nd ref="12785555657"/>
+    <nd ref="10315805789"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Công trường Quách Thị Trang"/>
+    <tag k="name:en" v="Quach Thi Trang Square"/>
+    <tag k="name:fr" v="Place Quach Thi Trang"/>
+    <tag k="name:th" v="จัตุรัสกว๊ากถิจัง"/>
+    <tag k="name:vi" v="Công trường Quách Thị Trang"/>
+    <tag k="old_name:1916-1955" v="Place Eugène Cuniac"/>
+    <tag k="old_name:1955-1975" v="Công trường Diên Hồng"/>
+    <tag k="old_name:en:1955-1975" v="Dien Hong Square"/>
+    <tag k="old_name:fr:1916-1955" v="Place Eugène Cuniac"/>
+    <tag k="old_name:fr:1955-1975" v="Place Dien Hong"/>
+    <tag k="old_name:vi:1955-1975" v="Công trường Diên Hồng"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1132560842">
+    <nd ref="10560232673"/>
+    <nd ref="10560232674"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lane_markings" v="no"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Sa-Su 18:30-23:00)"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Street"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ms" v="Jalan Le Loi"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Rue Bonard"/>
+    <tag k="old_name:fr" v="Rue Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1132560843">
+    <nd ref="10560232676"/>
+    <nd ref="10560232672"/>
+    <nd ref="10560232675"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lane_markings" v="no"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Sa-Su 18:30-23:00)"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Street"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ms" v="Jalan Le Loi"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Rue Bonard"/>
+    <tag k="old_name:fr" v="Rue Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1174209077">
+    <nd ref="411918860"/>
+    <nd ref="6747261114"/>
+    <nd ref="7520559990"/>
+    <nd ref="411926197"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Pasteur"/>
+    <tag k="name:en" v="Pasteur Street"/>
+    <tag k="name:fr" v="Rue Pasteur"/>
+    <tag k="name:id" v="Jalan Pasteur"/>
+    <tag k="name:ms" v="Jalan Pasteur"/>
+    <tag k="name:ru" v="улица Пастера"/>
+    <tag k="name:zh" v="巴斯德路"/>
+    <tag k="old_name" v="Rue Pellerin"/>
+    <tag k="old_name:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:1955-1975" v="Pasteur"/>
+    <tag k="old_name:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:en" v="Pellerin Street"/>
+    <tag k="old_name:en:1865-1955" v="Pellerin Street"/>
+    <tag k="old_name:en:1955-1975" v="Pasteur Street"/>
+    <tag k="old_name:en:1975-1991" v="Nguyen Thi Minh Khai Street"/>
+    <tag k="old_name:fr" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1955-1975" v="Rue Pasteur"/>
+    <tag k="old_name:fr:1975-1991" v="Rue Nguyen Thi Minh Khai"/>
+    <tag k="old_name:id" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1865-1955" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1955-1975" v="Jalan Pasteur"/>
+    <tag k="old_name:id:1975-1991" v="Jalan Nguyen Thi Minh Khai"/>
+    <tag k="old_name:ru" v="улица Пельрена"/>
+    <tag k="old_name:ru:1865-1955" v="улица Пельрена"/>
+    <tag k="old_name:ru:1955-1975" v="улица Пастера"/>
+    <tag k="old_name:ru:1975-1991" v="улица Нгуен Тхи Минь Хай"/>
+    <tag k="old_name:vi" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1865-1955" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1955-1975" v="Đường Pasteur"/>
+    <tag k="old_name:vi:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:zh" v="佩勒林路"/>
+    <tag k="old_name:zh:1865-1955" v="佩勒林路"/>
+    <tag k="old_name:zh:1955-1975" v="巴士德路"/>
+    <tag k="old_name:zh:1975-1991" v="阮氏明开路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1174209078">
+    <nd ref="411926620"/>
+    <nd ref="411926586"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Tôn Thất Thiệp"/>
+    <tag k="name:en" v="Ton That Thiep Street"/>
+    <tag k="name:id" v="Jalan Ton That Thiep"/>
+    <tag k="name:ms" v="Jalan Ton That Thiep"/>
+    <tag k="name:ru" v="улица Тон Тхат Тхьеп"/>
+    <tag k="name:zh" v="尊室涉街"/>
+    <tag k="old_name" v="Rue Ohier"/>
+    <tag k="old_name:-1863" v="Rue n° 9"/>
+    <tag k="old_name:1863-1871" v="Rue de l'Église"/>
+    <tag k="old_name:1871-1955" v="Rue Ohier"/>
+    <tag k="old_name:en" v="Ohier Street"/>
+    <tag k="old_name:en:-1863" v="Street no. 9"/>
+    <tag k="old_name:en:1863-1871" v="Church Street"/>
+    <tag k="old_name:en:1871-1955" v="Ohier Street"/>
+    <tag k="old_name:fr" v="Rue Ohier"/>
+    <tag k="old_name:fr:-1865" v="Rue n° 9"/>
+    <tag k="old_name:fr:1863-1971" v="Rue de l'Église"/>
+    <tag k="old_name:fr:1871-1955" v="Rue Ohier"/>
+    <tag k="old_name:id" v="Jalan Ohier"/>
+    <tag k="old_name:id:-1863" v="Jalan No 9"/>
+    <tag k="old_name:id:1863-1871" v="Jalan Gereja"/>
+    <tag k="old_name:id:1871-1955" v="Jalan Ohier"/>
+    <tag k="old_name:ms" v="Jalan Ohier"/>
+    <tag k="old_name:ms:-1863" v="Jalan No. 9"/>
+    <tag k="old_name:ms:1863-1871" v="Jalan Gereja"/>
+    <tag k="old_name:ms:1871-1955" v="Jalan Ohier"/>
+    <tag k="old_name:ru" v="улица Оера"/>
+    <tag k="old_name:ru:-1863" v="улица № 9"/>
+    <tag k="old_name:ru:1863-1871" v="улица Церкви"/>
+    <tag k="old_name:ru:1871-1955" v="улица Оера"/>
+    <tag k="old_name:vi" v="Đường Ohier"/>
+    <tag k="old_name:vi:-1863" v="Đường số 9"/>
+    <tag k="old_name:vi:1863-1871" v="Đường l'Église"/>
+    <tag k="old_name:vi:1871-1955" v="Đường Ohier"/>
+    <tag k="old_name:zh" v="奥希尔路"/>
+    <tag k="old_name:zh:-1863" v="9号路"/>
+    <tag k="old_name:zh:1863-1871" v="教堂路"/>
+    <tag k="old_name:zh:1871-1955" v="奥希尔路"/>
+    <tag k="sorting_name" v="Tôn Thất Thiệp"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1174209705">
+    <nd ref="411926153"/>
+    <nd ref="6534620906"/>
+    <nd ref="411926158"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Huỳnh Thúc Kháng"/>
+    <tag k="name:en" v="Huynh Thuc Khang Street"/>
+    <tag k="name:id" v="Jalan Huynh Thuc Khang"/>
+    <tag k="name:ru" v="улица Хвинь Тхук Ханг"/>
+    <tag k="name:zh" v="黃叔抗街"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1178195270">
+    <nd ref="411926537"/>
+    <nd ref="6793552945"/>
+    <nd ref="5763135365"/>
+    <nd ref="6789356585"/>
+    <nd ref="10996605791"/>
+    <nd ref="12392839596"/>
+    <nd ref="6789338782"/>
+    <nd ref="411926505"/>
+    <tag k="bus:lanes" v="|yes|no"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="moped:lanes" v="no|yes|yes"/>
+    <tag k="motor_vehicle:lanes" v="designated|yes|no"/>
+    <tag k="motorcycle:lanes" v="no|yes|yes"/>
+    <tag k="name" v="Lê Thánh Tôn"/>
+    <tag k="name:en" v="Le Thanh Ton Street"/>
+    <tag k="name:fr" v="Rue Le Thanh Ton"/>
+    <tag k="name:id" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ms" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ru" v="улица Ле Тхань Тон"/>
+    <tag k="name:zh" v="黎圣宋街"/>
+    <tag k="official_name" v="Đường Lê Thánh Tôn"/>
+    <tag k="old_name:-1955" v="Rue Lê-Loi"/>
+    <tag k="old_name:fr" v="Rue Lê-Loi"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1178195271">
+    <nd ref="2899065691"/>
+    <nd ref="11221021745"/>
+    <tag k="access" v="yes"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Phan Bội Châu"/>
+    <tag k="name:id" v="Jalan Phan Boi Chau"/>
+    <tag k="name:ms" v="Jalan Phan Boi Chau"/>
+    <tag k="name:ru" v="улица Фан Бой Тяу"/>
+    <tag k="name:zh" v="潘培珠街"/>
+    <tag k="old_name" v="Rue Vénot"/>
+    <tag k="old_name:fr" v="Rue Vénot"/>
+    <tag k="old_name:vi" v="Đường Vénot"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="oneway:mofa" v="no"/>
+    <tag k="oneway:moped" v="no"/>
+    <tag k="oneway:motorcycle" v="no"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1184131942">
+    <nd ref="7940914502"/>
+    <nd ref="12392839596"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 136 Đường Lê Thánh Tôn"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="1185248892">
+    <nd ref="411926197"/>
+    <nd ref="6793473877"/>
+    <nd ref="6793473872"/>
+    <nd ref="411926455"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Pasteur"/>
+    <tag k="name:en" v="Pasteur Street"/>
+    <tag k="name:fr" v="Rue Pasteur"/>
+    <tag k="name:id" v="Jalan Pasteur"/>
+    <tag k="name:ms" v="Jalan Pasteur"/>
+    <tag k="name:ru" v="улица Пастера"/>
+    <tag k="name:zh" v="巴斯德路"/>
+    <tag k="old_name" v="Rue Pellerin"/>
+    <tag k="old_name:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:1955-1975" v="Pasteur"/>
+    <tag k="old_name:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:en" v="Pellerin Street"/>
+    <tag k="old_name:en:1865-1955" v="Pellerin Street"/>
+    <tag k="old_name:en:1955-1975" v="Pasteur Street"/>
+    <tag k="old_name:en:1975-1991" v="Nguyen Thi Minh Khai Street"/>
+    <tag k="old_name:fr" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1955-1975" v="Rue Pasteur"/>
+    <tag k="old_name:fr:1975-1991" v="Rue Nguyen Thi Minh Khai"/>
+    <tag k="old_name:id" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1865-1955" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1955-1975" v="Jalan Pasteur"/>
+    <tag k="old_name:id:1975-1991" v="Jalan Nguyen Thi Minh Khai"/>
+    <tag k="old_name:ru" v="улица Пельрена"/>
+    <tag k="old_name:ru:1865-1955" v="улица Пельрена"/>
+    <tag k="old_name:ru:1955-1975" v="улица Пастера"/>
+    <tag k="old_name:ru:1975-1991" v="улица Нгуен Тхи Минь Хай"/>
+    <tag k="old_name:vi" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1865-1955" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1955-1975" v="Đường Pasteur"/>
+    <tag k="old_name:vi:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:zh" v="佩勒林路"/>
+    <tag k="old_name:zh:1865-1955" v="佩勒林路"/>
+    <tag k="old_name:zh:1955-1975" v="巴士德路"/>
+    <tag k="old_name:zh:1975-1991" v="阮氏明开路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1185248893">
+    <nd ref="411926197"/>
+    <nd ref="6793473878"/>
+    <nd ref="411926196"/>
+    <nd ref="411926153"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Huỳnh Thúc Kháng"/>
+    <tag k="name:en" v="Huynh Thuc Khang Street"/>
+    <tag k="name:id" v="Jalan Huynh Thuc Khang"/>
+    <tag k="name:ru" v="улица Хвинь Тхук Ханг"/>
+    <tag k="name:zh" v="黃叔抗街"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1185264964">
+    <nd ref="411926505"/>
+    <nd ref="6789338781"/>
+    <nd ref="6789338780"/>
+    <nd ref="411926438"/>
+    <tag k="bus:lanes" v="|yes|no"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="moped:lanes" v="no|yes|yes"/>
+    <tag k="motor_vehicle:lanes" v="designated|yes|no"/>
+    <tag k="motorcycle:lanes" v="no|yes|yes"/>
+    <tag k="name" v="Lê Thánh Tôn"/>
+    <tag k="name:en" v="Le Thanh Ton Street"/>
+    <tag k="name:fr" v="Rue Le Thanh Ton"/>
+    <tag k="name:id" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ms" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ru" v="улица Ле Тхань Тон"/>
+    <tag k="name:zh" v="黎圣宋街"/>
+    <tag k="official_name" v="Đường Lê Thánh Tôn"/>
+    <tag k="old_name:-1955" v="Rue Lê-Loi"/>
+    <tag k="old_name:fr" v="Rue Lê-Loi"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1201603875">
+    <nd ref="11140371367"/>
+    <nd ref="12487537451"/>
+    <nd ref="12794140892"/>
+    <nd ref="11140335678"/>
+    <nd ref="2036083580"/>
+    <nd ref="6747199447"/>
+    <nd ref="411918810"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Hồ Huấn Nghiệp"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1207320850">
+    <nd ref="411925962"/>
+    <nd ref="411926010"/>
+    <nd ref="411919580"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Mạc Thị Bưởi"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1207320851">
+    <nd ref="411926010"/>
+    <nd ref="11640013456"/>
+    <nd ref="2036083003"/>
+    <nd ref="6747172986"/>
+    <nd ref="411918812"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Phan Văn Ðạt"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1211088877">
+    <nd ref="11221021745"/>
+    <nd ref="10942561831"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Công trường Quách Thị Trang"/>
+    <tag k="name:en" v="Quach Thi Trang Square"/>
+    <tag k="name:fr" v="Place Quach Thi Trang"/>
+    <tag k="name:vi" v="Công trường Quách Thị Trang"/>
+    <tag k="old_name:1916-1955" v="Place Eugène Cuniac"/>
+    <tag k="old_name:1955-1975" v="Công trường Diên Hồng"/>
+    <tag k="old_name:en:1955-1975" v="Dien Hong Square"/>
+    <tag k="old_name:fr:1916-1955" v="Place Eugène Cuniac"/>
+    <tag k="old_name:fr:1955-1975" v="Place Dien Hong"/>
+    <tag k="old_name:vi:1955-1975" v="Công trường Diên Hồng"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:right" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1211088878">
+    <nd ref="11221021745"/>
+    <nd ref="10558393145"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Phan Bội Châu"/>
+    <tag k="name:id" v="Jalan Phan Boi Chau"/>
+    <tag k="name:ms" v="Jalan Phan Boi Chau"/>
+    <tag k="name:ru" v="улица Фан Бой Тяу"/>
+    <tag k="name:zh" v="潘培珠街"/>
+    <tag k="old_name" v="Rue Vénot"/>
+    <tag k="old_name:fr" v="Rue Vénot"/>
+    <tag k="old_name:vi" v="Đường Vénot"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1228345132">
+    <nd ref="9722186805"/>
+    <nd ref="10107064851"/>
+    <nd ref="9824009361"/>
+    <nd ref="11221021745"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1228345133">
+    <nd ref="411919405"/>
+    <nd ref="6789206009"/>
+    <nd ref="12785300022"/>
+    <nd ref="3490015101"/>
+    <nd ref="10560232673"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1228345134">
+    <nd ref="12212093091"/>
+    <nd ref="6751232470"/>
+    <nd ref="6789206019"/>
+    <nd ref="411926197"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Huỳnh Thúc Kháng"/>
+    <tag k="name:en" v="Huynh Thuc Khang Street"/>
+    <tag k="name:id" v="Jalan Huynh Thuc Khang"/>
+    <tag k="name:ru" v="улица Хвинь Тхук Ханг"/>
+    <tag k="name:zh" v="黃叔抗街"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1228345135">
+    <nd ref="10107064856"/>
+    <nd ref="10107064855"/>
+    <nd ref="9713062519"/>
+    <nd ref="9713062518"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motorcycle" v="no"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1228345137">
+    <nd ref="4634456202"/>
+    <nd ref="10107064852"/>
+    <nd ref="9824009362"/>
+    <nd ref="10558393145"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="motorcycle" v="no"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1228553186">
+    <nd ref="9722186805"/>
+    <nd ref="411926001"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Nguyễn Trung Trực"/>
+    <tag k="name:en" v="Nguyen Trung Truc Street"/>
+    <tag k="name:id" v="Jalan Nguyen Trung Truc"/>
+    <tag k="name:ru" v="улица Нгуен Чунг Чык"/>
+    <tag k="name:zh" v="阮忠直街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1228553187">
+    <nd ref="411926001"/>
+    <nd ref="6789293583"/>
+    <nd ref="411926537"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Nguyễn Trung Trực"/>
+    <tag k="name:en" v="Nguyen Trung Truc Street"/>
+    <tag k="name:id" v="Jalan Nguyen Trung Truc"/>
+    <tag k="name:ru" v="улица Нгуен Чунг Чык"/>
+    <tag k="name:zh" v="阮忠直街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1230624193">
+    <nd ref="9713062518"/>
+    <nd ref="9765777685"/>
+    <nd ref="10264812160"/>
+    <nd ref="10560232673"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="motorcycle" v="no"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1230624194">
+    <nd ref="9608426541"/>
+    <nd ref="9765777689"/>
+    <nd ref="1769277420"/>
+    <nd ref="4649997168"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motorcycle" v="no"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1232849513">
+    <nd ref="411926455"/>
+    <nd ref="11782344581"/>
+    <nd ref="11782344584"/>
+    <nd ref="6789206017"/>
+    <nd ref="6789206011"/>
+    <nd ref="411919405"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Pasteur"/>
+    <tag k="name:en" v="Pasteur Street"/>
+    <tag k="name:fr" v="Rue Pasteur"/>
+    <tag k="name:id" v="Jalan Pasteur"/>
+    <tag k="name:ms" v="Jalan Pasteur"/>
+    <tag k="name:ru" v="улица Пастера"/>
+    <tag k="name:zh" v="巴斯德路"/>
+    <tag k="old_name" v="Rue Pellerin"/>
+    <tag k="old_name:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:1955-1975" v="Pasteur"/>
+    <tag k="old_name:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:en" v="Pellerin Street"/>
+    <tag k="old_name:en:1865-1955" v="Pellerin Street"/>
+    <tag k="old_name:en:1955-1975" v="Pasteur Street"/>
+    <tag k="old_name:en:1975-1991" v="Nguyen Thi Minh Khai Street"/>
+    <tag k="old_name:fr" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1955-1975" v="Rue Pasteur"/>
+    <tag k="old_name:fr:1975-1991" v="Rue Nguyen Thi Minh Khai"/>
+    <tag k="old_name:id" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1865-1955" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1955-1975" v="Jalan Pasteur"/>
+    <tag k="old_name:id:1975-1991" v="Jalan Nguyen Thi Minh Khai"/>
+    <tag k="old_name:ru" v="улица Пельрена"/>
+    <tag k="old_name:ru:1865-1955" v="улица Пельрена"/>
+    <tag k="old_name:ru:1955-1975" v="улица Пастера"/>
+    <tag k="old_name:ru:1975-1991" v="улица Нгуен Тхи Минь Хай"/>
+    <tag k="old_name:vi" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1865-1955" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1955-1975" v="Đường Pasteur"/>
+    <tag k="old_name:vi:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:zh" v="佩勒林路"/>
+    <tag k="old_name:zh:1865-1955" v="佩勒林路"/>
+    <tag k="old_name:zh:1955-1975" v="巴士德路"/>
+    <tag k="old_name:zh:1975-1991" v="阮氏明开路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1232849514">
+    <nd ref="9708695734"/>
+    <nd ref="9765777688"/>
+    <nd ref="7498869413"/>
+    <nd ref="411919360"/>
+    <nd ref="9824009360"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1232849515">
+    <nd ref="10107064857"/>
+    <nd ref="6751232471"/>
+    <nd ref="6789206010"/>
+    <nd ref="411919405"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1232849516">
+    <nd ref="411919405"/>
+    <nd ref="9713062518"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Pasteur"/>
+    <tag k="name:en" v="Pasteur Street"/>
+    <tag k="name:fr" v="Rue Pasteur"/>
+    <tag k="name:id" v="Jalan Pasteur"/>
+    <tag k="name:ms" v="Jalan Pasteur"/>
+    <tag k="name:ru" v="улица Пастера"/>
+    <tag k="name:zh" v="巴斯德路"/>
+    <tag k="old_name" v="Rue Pellerin"/>
+    <tag k="old_name:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:1955-1975" v="Pasteur"/>
+    <tag k="old_name:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:en" v="Pellerin Street"/>
+    <tag k="old_name:en:1865-1955" v="Pellerin Street"/>
+    <tag k="old_name:en:1955-1975" v="Pasteur Street"/>
+    <tag k="old_name:en:1975-1991" v="Nguyen Thi Minh Khai Street"/>
+    <tag k="old_name:fr" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1955-1975" v="Rue Pasteur"/>
+    <tag k="old_name:fr:1975-1991" v="Rue Nguyen Thi Minh Khai"/>
+    <tag k="old_name:id" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1865-1955" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1955-1975" v="Jalan Pasteur"/>
+    <tag k="old_name:id:1975-1991" v="Jalan Nguyen Thi Minh Khai"/>
+    <tag k="old_name:ru" v="улица Пельрена"/>
+    <tag k="old_name:ru:1865-1955" v="улица Пельрена"/>
+    <tag k="old_name:ru:1955-1975" v="улица Пастера"/>
+    <tag k="old_name:ru:1975-1991" v="улица Нгуен Тхи Минь Хай"/>
+    <tag k="old_name:vi" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1865-1955" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1955-1975" v="Đường Pasteur"/>
+    <tag k="old_name:vi:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:zh" v="佩勒林路"/>
+    <tag k="old_name:zh:1865-1955" v="佩勒林路"/>
+    <tag k="old_name:zh:1955-1975" v="巴士德路"/>
+    <tag k="old_name:zh:1975-1991" v="阮氏明开路"/>
+    <tag k="oneway" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1239028499">
+    <nd ref="5743072751"/>
+    <nd ref="11313988768"/>
+    <nd ref="7502728047"/>
+    <nd ref="411919193"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="name" v="Đường Lý Tự Trọng"/>
+    <tag k="name:en" v="Ly Tu Trong Street"/>
+    <tag k="name:id" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ms" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ru" v="улица Ли Ты Чонг"/>
+    <tag k="name:vi" v="Lý Tự Trọng"/>
+    <tag k="name:zh" v="李自仲路"/>
+    <tag k="old_name" v="Gia Long"/>
+    <tag k="old_name:fr" v="Rue de la Grandière"/>
+    <tag k="old_name:vi" v="Gia Long"/>
+    <tag k="old_name:zh" v="嘉隆路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1267913090">
+    <nd ref="5743072751"/>
+    <nd ref="11313988767"/>
+    <nd ref="11494677862"/>
+    <nd ref="11305274928"/>
+    <nd ref="6753854479"/>
+    <nd ref="411926545"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Nam Kỳ Khởi Nghĩa"/>
+    <tag k="name:ja" v="ナムキーコイギア通り"/>
+    <tag k="old_name" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="old_name:fr" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="old_name:vi" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1267913092">
+    <nd ref="411926545"/>
+    <nd ref="6793552947"/>
+    <nd ref="6789293584"/>
+    <nd ref="411926537"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="name" v="Lê Thánh Tôn"/>
+    <tag k="name:en" v="Le Thanh Ton Street"/>
+    <tag k="name:fr" v="Rue Le Thanh Ton"/>
+    <tag k="name:id" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ms" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ru" v="улица Ле Тхань Тон"/>
+    <tag k="name:zh" v="黎圣宋街"/>
+    <tag k="official_name" v="Đường Lê Thánh Tôn"/>
+    <tag k="old_name:-1955" v="Rue Lê-Loi"/>
+    <tag k="old_name:fr" v="Rue Lê-Loi"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1268380525">
+    <nd ref="9824009360"/>
+    <nd ref="9722186805"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1278461433">
+    <nd ref="411926201"/>
+    <nd ref="6859935900"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Nguyễn Du"/>
+    <tag k="name:en" v="Nguyen Du Street"/>
+    <tag k="name:zh" v="阮攸街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1278461434">
+    <nd ref="6859935900"/>
+    <nd ref="7501050922"/>
+    <nd ref="7501050919"/>
+    <nd ref="11537242387"/>
+    <nd ref="411926380"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Đường Ðồng Khởi"/>
+    <tag k="name:en" v="Dong Khoi Street"/>
+    <tag k="name:fr" v="Rue Dong Khoi"/>
+    <tag k="name:id" v="Jalan Dong Khoi"/>
+    <tag k="name:ja" v="ドンコイ通り"/>
+    <tag k="name:ms" v="Jalan Dong Khoi"/>
+    <tag k="name:ru" v="улица Донг Хой"/>
+    <tag k="name:vi" v="Đồng Khởi"/>
+    <tag k="name:zh" v="同起路"/>
+    <tag k="old_name" v="Tự Do"/>
+    <tag k="old_name:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:1954-1975" v="Tự Do"/>
+    <tag k="old_name:fr" v="Rue Catinat"/>
+    <tag k="old_name:fr:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:fr:1954-1975" v="Rue Tu Do"/>
+    <tag k="old_name:id" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:id:1864-1954" v="Jalan Catinat"/>
+    <tag k="old_name:id:1954-1975" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:ru" v="улица Ты Зо (Свободы)"/>
+    <tag k="old_name:vi" v="Tự Do"/>
+    <tag k="old_name:zh" v="自由路"/>
+    <tag k="old_name:zh:1864-1954" v="卡迪那路"/>
+    <tag k="old_name:zh:1954-1975" v="自由路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1278461435">
+    <nd ref="411919193"/>
+    <nd ref="11537242378"/>
+    <nd ref="7501051053"/>
+    <nd ref="7501051052"/>
+    <nd ref="11537242383"/>
+    <nd ref="411926380"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Lý Tự Trọng"/>
+    <tag k="name:en" v="Ly Tu Trong Street"/>
+    <tag k="name:etymology" v="Lý Tự Trọng"/>
+    <tag k="name:etymology:wikidata" v="Q6711589"/>
+    <tag k="name:id" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ms" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ru" v="улица Ли Ты Чонг"/>
+    <tag k="name:vi" v="Lý Tự Trọng"/>
+    <tag k="name:zh" v="李自仲路"/>
+    <tag k="old_name" v="Gia Long"/>
+    <tag k="old_name:etymology" v="Gia Long"/>
+    <tag k="old_name:etymology:wikidata" v="Q210417"/>
+    <tag k="old_name:fr" v="Rue de la Grandière"/>
+    <tag k="old_name:vi" v="Gia Long"/>
+    <tag k="old_name:vi:etymology" v="Gia Long"/>
+    <tag k="old_name:vi:etymology:wikidata" v="Q210417"/>
+    <tag k="old_name:zh" v="嘉隆路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q108166873"/>
+  </way>
+  <way id="1278461436">
+    <nd ref="411926701"/>
+    <nd ref="11551555124"/>
+    <nd ref="5742670251"/>
+    <nd ref="5742670248"/>
+    <nd ref="7500135649"/>
+    <nd ref="411926157"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="name" v="Đường Lê Thánh Tôn"/>
+    <tag k="name:en" v="Le Thanh Ton Street"/>
+    <tag k="name:fr" v="Rue Lê Thanh Ton"/>
+    <tag k="name:id" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ja" v="レタントン通り"/>
+    <tag k="name:ms" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ru" v="улица Ле Тхань Тон"/>
+    <tag k="name:zh" v="黎圣宋街"/>
+    <tag k="old_name:-1955" v="Rue Lê-Loi"/>
+    <tag k="old_name:fr" v="Rue Lê-Loi"/>
+    <tag k="old_name:zh" v="黎利路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1278461437">
+    <nd ref="411926701"/>
+    <nd ref="11551555125"/>
+    <nd ref="7529106252"/>
+    <nd ref="411926594"/>
+    <tag k="highway" v="primary"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Đường Hai Bà Trưng"/>
+    <tag k="name:en" v="Hai Ba Trung Street"/>
+    <tag k="name:id" v="Jalan Hai Ba Trung"/>
+    <tag k="name:ja" v="ハイバーチュン通り"/>
+    <tag k="name:vi" v="Hai Bà Trưng"/>
+    <tag k="name:vi-Hani" v="塘𠄩婆徵"/>
+    <tag k="name:zh" v="二徵夫人路"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1278461438">
+    <nd ref="411926380"/>
+    <nd ref="7500135731"/>
+    <nd ref="7500135735"/>
+    <nd ref="7500135650"/>
+    <nd ref="411926157"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Đường Ðồng Khởi"/>
+    <tag k="name:en" v="Dong Khoi Street"/>
+    <tag k="name:fr" v="Rue Dong Khoi"/>
+    <tag k="name:id" v="Jalan Dong Khoi"/>
+    <tag k="name:ja" v="ドンコイ通り"/>
+    <tag k="name:ms" v="Jalan Dong Khoi"/>
+    <tag k="name:ru" v="улица Донг Хой"/>
+    <tag k="name:vi" v="Đồng Khởi"/>
+    <tag k="name:zh" v="同起路"/>
+    <tag k="old_name" v="Tự Do"/>
+    <tag k="old_name:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:1954-1975" v="Tự Do"/>
+    <tag k="old_name:fr" v="Rue Catinat"/>
+    <tag k="old_name:fr:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:fr:1954-1975" v="Rue Tu Do"/>
+    <tag k="old_name:id" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:id:1864-1954" v="Jalan Catinat"/>
+    <tag k="old_name:id:1954-1975" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:ru" v="улица Ты Зо (Свободы)"/>
+    <tag k="old_name:vi" v="Tự Do"/>
+    <tag k="old_name:zh" v="自由路"/>
+    <tag k="old_name:zh:1864-1954" v="卡迪那路"/>
+    <tag k="old_name:zh:1954-1975" v="自由路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1278461439">
+    <nd ref="411926157"/>
+    <nd ref="7500135648"/>
+    <nd ref="2907818497"/>
+    <nd ref="1985346078"/>
+    <nd ref="2907818499"/>
+    <nd ref="1769277433"/>
+    <nd ref="2907818498"/>
+    <nd ref="1769277475"/>
+    <nd ref="1769277421"/>
+    <nd ref="3335337345"/>
+    <nd ref="411919545"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Đường Ðồng Khởi"/>
+    <tag k="name:en" v="Dong Khoi Street"/>
+    <tag k="name:fr" v="Rue Dong Khoi"/>
+    <tag k="name:id" v="Jalan Dong Khoi"/>
+    <tag k="name:ja" v="ドンコイ通り"/>
+    <tag k="name:ms" v="Jalan Dong Khoi"/>
+    <tag k="name:ru" v="улица Донг Хой"/>
+    <tag k="name:vi" v="Đồng Khởi"/>
+    <tag k="name:zh" v="同起路"/>
+    <tag k="old_name" v="Tự Do"/>
+    <tag k="old_name:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:1954-1975" v="Tự Do"/>
+    <tag k="old_name:fr" v="Rue Catinat"/>
+    <tag k="old_name:fr:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:fr:1954-1975" v="Rue Tu Do"/>
+    <tag k="old_name:id" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:id:1864-1954" v="Jalan Catinat"/>
+    <tag k="old_name:id:1954-1975" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:ru" v="улица Ты Зо (Свободы)"/>
+    <tag k="old_name:vi" v="Tự Do"/>
+    <tag k="old_name:zh" v="自由路"/>
+    <tag k="old_name:zh:1864-1954" v="卡迪那路"/>
+    <tag k="old_name:zh:1954-1975" v="自由路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1281028459">
+    <nd ref="411926594"/>
+    <nd ref="7529106274"/>
+    <nd ref="411921534"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="name" v="Đường Lý Tự Trọng"/>
+    <tag k="name:en" v="Ly Tu Trong Street"/>
+    <tag k="name:id" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ms" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ru" v="улица Ли Ты Чонг"/>
+    <tag k="name:vi" v="Lý Tự Trọng"/>
+    <tag k="name:zh" v="李自仲路"/>
+    <tag k="old_name" v="Gia Long"/>
+    <tag k="old_name:fr" v="Rue de la Grandière"/>
+    <tag k="old_name:vi" v="Gia Long"/>
+    <tag k="old_name:zh" v="嘉隆路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1296762105">
+    <nd ref="4649997168"/>
+    <nd ref="4634456202"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motorcycle" v="no"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1296762107">
+    <nd ref="1769277447"/>
+    <nd ref="10107064856"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="motorcycle" v="no"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1296762109">
+    <nd ref="411919358"/>
+    <nd ref="10107064857"/>
+    <tag k="alt_name:vi" v="Đại lộ Lê Lợi"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="name" v="Lê Lợi"/>
+    <tag k="name:en" v="Le Loi Boulevard"/>
+    <tag k="name:fr" v="Boulevard Le Loi"/>
+    <tag k="name:id" v="Jalan Le Loi"/>
+    <tag k="name:ja" v="レロイ通り"/>
+    <tag k="name:ru" v="улица Ле Лой"/>
+    <tag k="name:th" v="ถนนเลเหล่ย"/>
+    <tag k="name:vi" v="Lê Lợi"/>
+    <tag k="name:zh" v="黎利街"/>
+    <tag k="old_name" v="Boulevard Bonard"/>
+    <tag k="old_name:fr" v="Boulevard Bonard"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1308971677">
+    <nd ref="1770305098"/>
+    <nd ref="411926393"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Đông Du"/>
+    <tag k="name:en" v="Dong Du Street"/>
+    <tag k="name:id" v="Jalan Dong Du"/>
+    <tag k="name:ja" v="ドンユー通り"/>
+    <tag k="name:ms" v="Jalan Dong Du"/>
+    <tag k="name:ru" v="улица Донг Зу"/>
+    <tag k="name:zh" v="东游街"/>
+    <tag k="old_name" v="Thái Lập Thành"/>
+    <tag k="old_name:1871-1897" v="Rue Tu Duc"/>
+    <tag k="old_name:1897-1955" v="Rue Amiral Dupré"/>
+    <tag k="old_name:1955-1975" v="Thái Lập Thành"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1343964589">
+    <nd ref="411919545"/>
+    <nd ref="411919580"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Ðồng Khởi"/>
+    <tag k="name:en" v="Dong Khoi Street"/>
+    <tag k="name:fr" v="Rue Dong Khoi"/>
+    <tag k="name:id" v="Jalan Dong Khoi"/>
+    <tag k="name:ja" v="ドンコイ通り"/>
+    <tag k="name:ms" v="Jalan Dong Khoi"/>
+    <tag k="name:ru" v="улица Донг Хой"/>
+    <tag k="name:vi" v="Đồng Khởi"/>
+    <tag k="name:zh" v="同起路"/>
+    <tag k="old_name" v="Tự Do"/>
+    <tag k="old_name:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:1954-1975" v="Tự Do"/>
+    <tag k="old_name:fr" v="Rue Catinat"/>
+    <tag k="old_name:fr:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:fr:1954-1975" v="Rue Tu Do"/>
+    <tag k="old_name:id" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:id:1864-1954" v="Jalan Catinat"/>
+    <tag k="old_name:id:1954-1975" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:ru" v="улица Ты Зо (Свободы)"/>
+    <tag k="old_name:vi" v="Tự Do"/>
+    <tag k="old_name:zh" v="自由路"/>
+    <tag k="old_name:zh:1864-1954" v="卡迪那路"/>
+    <tag k="old_name:zh:1954-1975" v="自由路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1343964590">
+    <nd ref="411925962"/>
+    <nd ref="411926393"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Hai Bà Trưng"/>
+    <tag k="name:en" v="Hai Ba Trung Street"/>
+    <tag k="name:id" v="Jalan Hai Ba Trung"/>
+    <tag k="name:vi" v="Hai Bà Trưng"/>
+    <tag k="name:vi-Hani" v="塘𠄩婆徵"/>
+    <tag k="name:zh" v="二徵夫人路"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1343964595">
+    <nd ref="411926545"/>
+    <nd ref="11305065255"/>
+    <nd ref="10215970014"/>
+    <nd ref="9824009360"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Nam Kỳ Khởi Nghĩa"/>
+    <tag k="name:ja" v="ナムキーコイギア通り"/>
+    <tag k="old_name" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="old_name:fr" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="old_name:vi" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1349710111">
+    <nd ref="12485856845"/>
+    <nd ref="12485856846"/>
+    <nd ref="12485856847"/>
+    <nd ref="12485856848"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 30 Hai Bà Trưng"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="1349898944">
+    <nd ref="12487537451"/>
+    <nd ref="12487537452"/>
+    <nd ref="12487537453"/>
+    <nd ref="12487537454"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 10 Hồ Huấn Nghiệp"/>
+  </way>
+  <way id="1353870256">
+    <nd ref="12528588180"/>
+    <nd ref="12528588181"/>
+    <nd ref="12528588182"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="Hẻm 110 Hàm Nghi"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="1368966929">
+    <nd ref="9824009360"/>
+    <nd ref="4649997168"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 20:00-23:59; Apr 30 00:00-14:00)"/>
+    <tag k="name" v="Nam Kỳ Khởi Nghĩa"/>
+    <tag k="name:ja" v="ナムキーコイギア通り"/>
+    <tag k="old_name" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="old_name:fr" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="old_name:vi" v="Maréchal de Lattre de Tassigny"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1372004229">
+    <nd ref="1769277472"/>
+    <nd ref="12785300023"/>
+    <nd ref="2043347015"/>
+    <nd ref="5743072754"/>
+    <nd ref="6789206001"/>
+    <nd ref="411919215"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lanes:motorcycle" v="1"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00; Apr 30 19:00-23:00)"/>
+    <tag k="motorcar" v="yes"/>
+    <tag k="motorcycle:lanes" v="||yes"/>
+    <tag k="name" v="Lê Thánh Tôn"/>
+    <tag k="name:en" v="Le Thanh Ton Street"/>
+    <tag k="name:fr" v="Rue Le Thanh Ton"/>
+    <tag k="name:id" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ja" v="レタントン通り"/>
+    <tag k="name:ms" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ru" v="улица Ле Тхань Тон"/>
+    <tag k="name:zh" v="黎圣宗路"/>
+    <tag k="old_name:-1955" v="Rue Lê-Loi"/>
+    <tag k="old_name:fr" v="Rue Lê-Loi"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1372004230">
+    <nd ref="7498869318"/>
+    <nd ref="1769277472"/>
+    <tag k="alt_name:vi" v="Đại lộ Nguyễn Huệ"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 19:00-23:59; Apr 30 00:00-14:00; Apr 30 19:00-23:00)"/>
+    <tag k="name" v="Nguyễn Huệ"/>
+    <tag k="name:en" v="Nguyen Hue Boulevard"/>
+    <tag k="name:fr" v="Boulevard Nguyen Hue"/>
+    <tag k="name:id" v="Jalan Nguyen Hue"/>
+    <tag k="name:ja" v="グエンフエ通り"/>
+    <tag k="name:ms" v="Jalan Nguyen Hue"/>
+    <tag k="name:ru" v="улица Нгуен Хуе"/>
+    <tag k="name:zh" v="阮惠路"/>
+    <tag k="old_name" v="Boulevard Charner"/>
+    <tag k="old_name:fr" v="Boulevard Charner"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="right"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1372004231">
+    <nd ref="7500135737"/>
+    <nd ref="7498869315"/>
+    <nd ref="1769277472"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lanes:motorcycle" v="1"/>
+    <tag k="motor_vehicle:conditional" v="no @ (Apr 29 23:00-23:59; Apr 30 00:00-14:00; Apr 30 19:00-23:00)"/>
+    <tag k="motorcar" v="yes"/>
+    <tag k="motorcycle:lanes" v="||yes"/>
+    <tag k="name" v="Lê Thánh Tôn"/>
+    <tag k="name:en" v="Le Thanh Ton Street"/>
+    <tag k="name:fr" v="Rue Le Thanh Ton"/>
+    <tag k="name:id" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ja" v="レタントン通り"/>
+    <tag k="name:ms" v="Jalan Le Thanh Ton"/>
+    <tag k="name:ru" v="улица Ле Тхань Тон"/>
+    <tag k="name:zh" v="黎圣宗路"/>
+    <tag k="old_name:-1955" v="Rue Lê-Loi"/>
+    <tag k="old_name:fr" v="Rue Lê-Loi"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1375732864">
+    <nd ref="411925937"/>
+    <nd ref="10700203388"/>
+    <nd ref="6747143920"/>
+    <nd ref="2036083298"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="name" v="Ðồng Khởi"/>
+    <tag k="name:en" v="Dong Khoi Street"/>
+    <tag k="name:fr" v="Rue Dong Khoi"/>
+    <tag k="name:id" v="Jalan Dong Khoi"/>
+    <tag k="name:ja" v="ドンコイ通り"/>
+    <tag k="name:ms" v="Jalan Dong Khoi"/>
+    <tag k="name:ru" v="улица Донг Хой"/>
+    <tag k="name:vi" v="Đồng Khởi"/>
+    <tag k="name:zh" v="同起路"/>
+    <tag k="old_name" v="Tự Do"/>
+    <tag k="old_name:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:1954-1975" v="Tự Do"/>
+    <tag k="old_name:fr" v="Rue Catinat"/>
+    <tag k="old_name:fr:1864-1954" v="Rue Catinat"/>
+    <tag k="old_name:fr:1954-1975" v="Rue Tu Do"/>
+    <tag k="old_name:id" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:id:1864-1954" v="Jalan Catinat"/>
+    <tag k="old_name:id:1954-1975" v="Jalan Tu Do (Kebebasan)"/>
+    <tag k="old_name:ru" v="улица Ты Зо (Свободы)"/>
+    <tag k="old_name:vi" v="Tự Do"/>
+    <tag k="old_name:zh" v="自由路"/>
+    <tag k="old_name:zh:1864-1954" v="卡迪那路"/>
+    <tag k="old_name:zh:1954-1975" v="自由路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1391882257">
+    <nd ref="7514003738"/>
+    <nd ref="12920957283"/>
+    <nd ref="12884031131"/>
+    <nd ref="12920957280"/>
+    <nd ref="12884031132"/>
+    <nd ref="12884031133"/>
+    <nd ref="12884031134"/>
+    <nd ref="12884031130"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Công trường Công xã Paris"/>
+    <tag k="name:ar" v="ساحة بلدية باريس"/>
+    <tag k="name:be" v="Плошча Парыжскай Камуны"/>
+    <tag k="name:cjm-Latn" v="Kleng bhum Paris"/>
+    <tag k="name:en" v="Paris Commune Square"/>
+    <tag k="name:fr" v="Place de la Commune-de-Paris"/>
+    <tag k="name:id" v="Alun-alun Komune Paris"/>
+    <tag k="name:ms" v="Dataran Komune Paris"/>
+    <tag k="name:ru" v="Площадь Парижской Коммуны"/>
+    <tag k="name:zh" v="巴黎公社广场"/>
+    <tag k="name:zh-Hant" v="巴黎公社廣場"/>
+    <tag k="old_name:1902-1955" v="Place Pigneau de Béhaine"/>
+    <tag k="old_name:1955-1964" v="Công trường Hòa Bình"/>
+    <tag k="old_name:1964-1975" v="Công trường Tổng thống John F. Kennedy"/>
+    <tag k="old_name:en:1955-1964" v="Hoa Binh Square"/>
+    <tag k="old_name:en:1964-1975" v="President John F. Kennedy Square"/>
+    <tag k="old_name:fr:1902-1955" v="Place Pigneau de Béhaine"/>
+    <tag k="old_name:fr:1955-1964" v="Place Hoa Binh"/>
+    <tag k="old_name:fr:1964-1975" v="Place John F. Kennedy"/>
+    <tag k="old_name:vi:1955-1964" v="Công trường Hòa Bình"/>
+    <tag k="old_name:vi:1964-1975" v="Công trường Tổng thống John F. Kennedy"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1391882258">
+    <nd ref="12884031130"/>
+    <nd ref="2408528251"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Công trường Công xã Paris"/>
+    <tag k="name:ar" v="ساحة بلدية باريس"/>
+    <tag k="name:be" v="Плошча Парыжскай Камуны"/>
+    <tag k="name:cjm-Latn" v="Kleng bhum Paris"/>
+    <tag k="name:en" v="Paris Commune Square"/>
+    <tag k="name:fr" v="Place de la Commune-de-Paris"/>
+    <tag k="name:id" v="Alun-alun Komune Paris"/>
+    <tag k="name:ms" v="Dataran Komune Paris"/>
+    <tag k="name:ru" v="Площадь Парижской Коммуны"/>
+    <tag k="name:zh" v="巴黎公社广场"/>
+    <tag k="name:zh-Hant" v="巴黎公社廣場"/>
+    <tag k="old_name:1902-1955" v="Place Pigneau de Béhaine"/>
+    <tag k="old_name:1955-1964" v="Công trường Hòa Bình"/>
+    <tag k="old_name:1964-1975" v="Công trường Tổng thống John F. Kennedy"/>
+    <tag k="old_name:en:1955-1964" v="Hoa Binh Square"/>
+    <tag k="old_name:en:1964-1975" v="President John F. Kennedy Square"/>
+    <tag k="old_name:fr:1902-1955" v="Place Pigneau de Béhaine"/>
+    <tag k="old_name:fr:1955-1964" v="Place Hoa Binh"/>
+    <tag k="old_name:fr:1964-1975" v="Place John F. Kennedy"/>
+    <tag k="old_name:vi:1955-1964" v="Công trường Hòa Bình"/>
+    <tag k="old_name:vi:1964-1975" v="Công trường Tổng thống John F. Kennedy"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1391978411">
+    <nd ref="411926617"/>
+    <nd ref="411919668"/>
+    <nd ref="5763135354"/>
+    <nd ref="411926412"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="name" v="Đường Lý Tự Trọng"/>
+    <tag k="name:en" v="Ly Tu Trong Street"/>
+    <tag k="name:id" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ms" v="Jalan Ly Tu Trong"/>
+    <tag k="name:ru" v="улица Ли Ты Чонг"/>
+    <tag k="name:vi" v="Lý Tự Trọng"/>
+    <tag k="name:zh" v="李自仲路"/>
+    <tag k="old_name" v="Gia Long"/>
+    <tag k="old_name:fr" v="Rue de la Grandière"/>
+    <tag k="old_name:vi" v="Gia Long"/>
+    <tag k="old_name:zh" v="嘉隆路"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1391978412">
+    <nd ref="411926537"/>
+    <nd ref="6793552946"/>
+    <nd ref="5763135348"/>
+    <nd ref="411926412"/>
+    <tag k="highway" v="residential"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Nguyễn Trung Trực"/>
+    <tag k="name:en" v="Nguyen Trung Truc Street"/>
+    <tag k="name:id" v="Jalan Nguyen Trung Truc"/>
+    <tag k="name:ru" v="улица Нгуен Чунг Чык"/>
+    <tag k="name:zh" v="阮忠直街"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1395935224">
+    <nd ref="12920957281"/>
+    <nd ref="12920957288"/>
+    <nd ref="12920957287"/>
+    <nd ref="12920957286"/>
+    <nd ref="12884031130"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Công trường Công xã Paris"/>
+    <tag k="name:ar" v="ساحة بلدية باريس"/>
+    <tag k="name:be" v="Плошча Парыжскай Камуны"/>
+    <tag k="name:fr" v="Place de la Commune-de-Paris"/>
+    <tag k="name:id" v="Alun-alun Komune Paris"/>
+    <tag k="name:ms" v="Dataran Komune Paris"/>
+    <tag k="name:ru" v="Площадь Парижской Коммуны"/>
+    <tag k="name:zh" v="巴黎公社广场"/>
+    <tag k="name:zh-Hant" v="巴黎公社廣場"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="1428265591">
+    <nd ref="9713062518"/>
+    <nd ref="9608426541"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Pasteur"/>
+    <tag k="name:en" v="Pasteur Street"/>
+    <tag k="name:fr" v="Rue Pasteur"/>
+    <tag k="name:id" v="Jalan Pasteur"/>
+    <tag k="name:ms" v="Jalan Pasteur"/>
+    <tag k="name:ru" v="улица Пастера"/>
+    <tag k="name:zh" v="巴斯德路"/>
+    <tag k="old_name" v="Rue Pellerin"/>
+    <tag k="old_name:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:1955-1975" v="Pasteur"/>
+    <tag k="old_name:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:en" v="Pellerin Street"/>
+    <tag k="old_name:en:1865-1955" v="Pellerin Street"/>
+    <tag k="old_name:en:1955-1975" v="Pasteur Street"/>
+    <tag k="old_name:en:1975-1991" v="Nguyen Thi Minh Khai Street"/>
+    <tag k="old_name:fr" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1955-1975" v="Rue Pasteur"/>
+    <tag k="old_name:fr:1975-1991" v="Rue Nguyen Thi Minh Khai"/>
+    <tag k="old_name:id" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1865-1955" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1955-1975" v="Jalan Pasteur"/>
+    <tag k="old_name:id:1975-1991" v="Jalan Nguyen Thi Minh Khai"/>
+    <tag k="old_name:ru" v="улица Пельрена"/>
+    <tag k="old_name:ru:1865-1955" v="улица Пельрена"/>
+    <tag k="old_name:ru:1955-1975" v="улица Пастера"/>
+    <tag k="old_name:ru:1975-1991" v="улица Нгуен Тхи Минь Хай"/>
+    <tag k="old_name:vi" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1865-1955" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1955-1975" v="Đường Pasteur"/>
+    <tag k="old_name:vi:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:zh" v="佩勒林路"/>
+    <tag k="old_name:zh:1865-1955" v="佩勒林路"/>
+    <tag k="old_name:zh:1955-1975" v="巴士德路"/>
+    <tag k="old_name:zh:1975-1991" v="阮氏明开路"/>
+    <tag k="oneway" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1428265592">
+    <nd ref="9608426541"/>
+    <nd ref="9708695734"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="50"/>
+    <tag k="name" v="Pasteur"/>
+    <tag k="name:en" v="Pasteur Street"/>
+    <tag k="name:fr" v="Rue Pasteur"/>
+    <tag k="name:id" v="Jalan Pasteur"/>
+    <tag k="name:ms" v="Jalan Pasteur"/>
+    <tag k="name:ru" v="улица Пастера"/>
+    <tag k="name:zh" v="巴斯德路"/>
+    <tag k="old_name" v="Rue Pellerin"/>
+    <tag k="old_name:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:1955-1975" v="Pasteur"/>
+    <tag k="old_name:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:en" v="Pellerin Street"/>
+    <tag k="old_name:en:1865-1955" v="Pellerin Street"/>
+    <tag k="old_name:en:1955-1975" v="Pasteur Street"/>
+    <tag k="old_name:en:1975-1991" v="Nguyen Thi Minh Khai Street"/>
+    <tag k="old_name:fr" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1865-1955" v="Rue Pellerin"/>
+    <tag k="old_name:fr:1955-1975" v="Rue Pasteur"/>
+    <tag k="old_name:fr:1975-1991" v="Rue Nguyen Thi Minh Khai"/>
+    <tag k="old_name:id" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1865-1955" v="Jalan Pellerin"/>
+    <tag k="old_name:id:1955-1975" v="Jalan Pasteur"/>
+    <tag k="old_name:id:1975-1991" v="Jalan Nguyen Thi Minh Khai"/>
+    <tag k="old_name:ru" v="улица Пельрена"/>
+    <tag k="old_name:ru:1865-1955" v="улица Пельрена"/>
+    <tag k="old_name:ru:1955-1975" v="улица Пастера"/>
+    <tag k="old_name:ru:1975-1991" v="улица Нгуен Тхи Минь Хай"/>
+    <tag k="old_name:vi" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1865-1955" v="Đường Pellerin"/>
+    <tag k="old_name:vi:1955-1975" v="Đường Pasteur"/>
+    <tag k="old_name:vi:1975-1991" v="Nguyễn Thị Minh Khai"/>
+    <tag k="old_name:zh" v="佩勒林路"/>
+    <tag k="old_name:zh:1865-1955" v="佩勒林路"/>
+    <tag k="old_name:zh:1955-1975" v="巴士德路"/>
+    <tag k="old_name:zh:1975-1991" v="阮氏明开路"/>
+    <tag k="oneway" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+
+</osm>
